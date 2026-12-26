@@ -11,7 +11,7 @@ You just found CERG. You have a repo full of Markdown. What do you actually do o
 CERG requires organizational commitment. Answer honestly:
 
 - Do you have a named person who will own security? (Even part-time, even informal.)
-- Does leadership support establishing guardrails — not just buying tools?
+- Does leadership support establishing guardrails, not just buying tools?
 - Can you name the systems, business units, and regulators in your scope?
 - Will you track versions, record decisions, and produce evidence?
 
@@ -84,7 +84,7 @@ If you are a one-person security function, use CERG as a planning reference and 
 ### First 48 hours
 
 1. **Read the [Cybersecurity Policy](governance/CERG-POL-001_Cybersecurity_Policy.md).** This is the spine. Nothing is authoritative until an Executive Sponsor signs this.
-2. **Read the [CERG Framework](governance/CERG-GOV-FRM-001_CERG_Framework.md)** — the three-pillar model. You'll consolidate roles heavily; that's expected.
+2. **Read the [CERG Framework](governance/CERG-GOV-FRM-001_CERG_Framework.md)**: the three-pillar model. You'll consolidate roles heavily; that's expected.
 3. **Read the [Small Team Adoption Path](governance/CERG-GOV-IMP-003_Small_Team_Adoption_Path.md).** This is your primary guide. It covers the CERG Lite package, small-team operating rhythm, role consolidation map, first 10 records, and spreadsheet schemas.
 4. **Read the [Role-Based Implementation Checklists](governance/CERG-GOV-IMP-006_Role_Based_Implementation_Checklists.md).** Use the small-team consolidated checklist if one person holds multiple roles.
 5. **Read the [Implementation Guide](governance/CERG-GOV-IMP-001_Implementation_and_Adaptation_Guide.md)** §4 (MVC). Follow the Minimum Viable CERG sequence.
@@ -115,7 +115,7 @@ Use the Record Catalog, Adoption Safety Guide, Small Team Adoption Path, and Rol
 
 - All 15 standards (bring in individually as needed)
 - Most procedures beyond VM and Risk Register
-- Operational packages (unless you're regulated — see Path 3)
+- Operational packages (unless you're regulated; see Path 3)
 - Workforce architecture docs (start with JF-001, defer per-role JDs)
 - Machine-readable artifacts
 - Detailed job descriptions
@@ -133,7 +133,7 @@ Use the Record Catalog, Adoption Safety Guide, Small Team Adoption Path, and Rol
 1. **Read the [CERG Framework](governance/CERG-GOV-FRM-001_CERG_Framework.md).** Map your existing team to the three pillars. Identify gaps.
 2. **Read the [Implementation Guide](governance/CERG-GOV-IMP-001_Implementation_and_Adaptation_Guide.md)** §4-5. Follow the MVC sequence plus core standards.
 3. **Map your current documents to CAT-001.** What do you already have that maps to a CERG artifact? What's missing?
-4. **Adopt the spine (8 MVC docs) first.** Adapt them to your organization — not the other way around.
+4. **Adopt the spine (8 MVC docs) first.** Adapt them to your organization, not the other way around.
 5. **Layer core standards next:** Access Management, Asset Management, Configuration Baseline (DISH), IT/Cloud/SaaS where applicable, Logging/Monitoring, and Resilience/Backup.
 6. **Add Architecture Review and TPRM procedures.** These are the two procedures that prevent the most future pain.
 
@@ -198,8 +198,8 @@ After one full cadence cycle (approximately 60 days), administer the [Stakeholde
 
 **Before you ask for help:**
 1. Re-read the [Implementation Guide](governance/CERG-GOV-IMP-001_Implementation_and_Adaptation_Guide.md) §9 (Common Adoption Pitfalls).
-2. Check your org profile in [VAR-001](governance/CERG-GOV-VAR-001_Organization_Adaptation_Profile.md) — are you still using the default values?
-3. Run `python3 tools/cerg-validate.py` — broken links or catalog mismatches will surface mechanical problems.
+2. Check your org profile in [VAR-001](governance/CERG-GOV-VAR-001_Organization_Adaptation_Profile.md): are you still using the default values?
+3. Run `python3 tools/cerg-validate.py`: broken links or catalog mismatches will surface mechanical problems.
 4. Look at the [examples/](examples/) directory for sample profiles that match your sector and size.
 
 ---
