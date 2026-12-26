@@ -70,7 +70,7 @@ The six phases map directly to the NIST RMF, with CERG pillar ownership assigned
 
 #### Phase RACI Sub-Matrices
 
-The following RACI sub-matrices resolve pillar ownership ambiguity for specific activities within each phase. **R** = Responsible (does the work), **A** = Accountable (owns the outcome — one per row), **C** = Consulted (provides input before decision), **I** = Informed (notified after decision).
+The following RACI sub-matrices resolve pillar ownership ambiguity for specific activities within each phase. **R** = Responsible (does the work), **A** = Accountable (owns the outcome, one per row), **C** = Consulted (provides input before decision), **I** = Informed (notified after decision).
 
 ##### Phase 1: Categorize — RACI
 
@@ -211,7 +211,7 @@ CERG uses a layered baseline model. Every system inherits the Organizational Bas
 
 > **The Overlay Principle**
 >
-> Overlays do not restart the control selection process, they add to the organizational baseline. A system in both the CUI scope and [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) scope carries the organizational baseline plus both applicable overlays. Governance tracks the combined control set per system; Engineering implements it. This prevents the "compliance tunnel vision" problem where teams optimize for one framework and inadvertently create gaps in another.
+> Overlays do not restart the control selection process; they add to the organizational baseline. A system in both the CUI scope and [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) scope carries the organizational baseline plus both applicable overlays. Governance tracks the combined control set per system; Engineering implements it. This prevents the "compliance tunnel vision" problem where teams optimize for one framework and inadvertently create gaps in another.
 
 ### 4.3 Tailoring and Scoping
 
@@ -286,7 +286,7 @@ The authoritative remediation-SLA table lives in [`CERG-PRC-VM-001`](../procedur
 
 > **One Source of Truth**
 >
-> Earlier drafts of this document carried a parallel SLA table. That table has been retired so that there is exactly one place in the library where a remediation SLA can be changed. If you find a stale SLA citation in another document, the corrective action is to update the citing document to point at PRC-VM-001 ,  not to restate the values.
+> Earlier drafts of this document carried a parallel SLA table. That table has been retired so that there is exactly one place in the library where a remediation SLA can be changed. If you find a stale SLA citation in another document, the corrective action is to update the citing document to point at PRC-VM-001, not to restate the values.
 
 ---
 
@@ -325,7 +325,7 @@ Governance assembles the authorization package for CISO review. A complete packa
 
 ### 8.1 Objective
 
-Continuous monitoring is the phase that separates Adaptive-tier programs from Repeatable ones. It is not a periodic review, it is an always-on operational posture that keeps the organization's risk picture current, feeds intelligence back into earlier RMF phases, and provides the CISO with real-time awareness of the organization's exposure.
+Continuous monitoring is the phase that separates Adaptive-tier programs from Repeatable ones. It is not a periodic review; it is an always-on operational posture that keeps the organization's risk picture current, feeds intelligence back into earlier RMF phases, and provides the CISO with real-time awareness of the organization's exposure.
 
 ### 8.2 Monitoring Program Components
 
@@ -363,7 +363,7 @@ Continuous monitoring is the phase that separates Adaptive-tier programs from Re
 
 ### 9.1 The Risk Register
 
-The CERG Risk Register is the authoritative record of all identified, assessed, and tracked cybersecurity risks. It is owned by Governance, populated by Risk, and informed by Engineering. It is not a spreadsheet that lives on a network share, it is a living operational tool that drives accountability and informs every authorization decision.
+The CERG Risk Register is the authoritative record of all identified, assessed, and tracked cybersecurity risks. It is owned by Governance, populated by Risk, and informed by Engineering. It is not a spreadsheet that lives on a network share; it is a living operational tool that drives accountability and informs every authorization decision.
 
 ### 9.2 Risk Statement Format (FAIR-Aligned)
 
@@ -388,7 +388,7 @@ Risk statements that cannot be written in this form are not yet risks; they are 
 
 ### 9.3 Threat Community Reference
 
-The FAIR Threat Community is the actor or natural force that initiates a loss event. The taxonomy below is the CERG default. Subordinate documents ,  particularly [`CERG Risk Taxonomy`](CERG-GOV-TAX-001_Risk_Taxonomy.md) ,  extend it with sector-specific actors (e.g., ICS-targeted APTs for OT).
+The FAIR Threat Community is the actor or natural force that initiates a loss event. The taxonomy below is the CERG default. Subordinate documents, particularly [`CERG Risk Taxonomy`](CERG-GOV-TAX-001_Risk_Taxonomy.md), extend it with sector-specific actors (e.g., ICS-targeted APTs for OT).
 
 | Community | Examples | Primary Loss Forms |
 |---|---|---|
@@ -530,7 +530,7 @@ CERG's cybersecurity risk tolerance is expressed in two complementary ways: a qu
 | Total open ALE (Critical + High) | >$15M | Small: >$2M · Mid: >$15M · Large: >$100M | Above tolerance; CISO briefs Board at the next cycle; mandatory treatment plan within 60 days |
 | Single-risk ALE | >$2M | Small: >$250K · Mid: >$2M · Large: >$10M | Mandatory CISO review at acceptance; auto-escalates to High at minimum |
 
-> **Calibration is the work.** Values above are preliminary defaults for a mid-market organization; they are not approved appetites until Finance signs the calibration. The pattern — qualitative posture per category plus quantitative ALE bands — is the part that does not change. See §9.8.1 for the full calibration workbook with revenue-gated scaling.
+> **Calibration is the work.** Values above are preliminary defaults for a mid-market organization; they are not approved appetites until Finance signs the calibration. The pattern, qualitative posture per category plus quantitative ALE bands, is the part that does not change. See §9.8.1 for the full calibration workbook with revenue-gated scaling.
 
 
 #### 9.8.1 Cybersecurity Risk Tolerance Calibration Workbook
@@ -579,7 +579,7 @@ The values in §9.8 are preliminary defaults calibrated to a mid-market organiza
 > - Satisfy a regulatory requirement by itself
 > - Excuse the organization from monitoring the risk
 >
-> **A risk acceptance that is not reviewed on cadence is not a treatment — it is neglect.** Every acceptance must have: a named business owner, a documented rationale, compensating controls where applicable, an expiration date, and a review commitment.
+> **A risk acceptance that is not reviewed on cadence is not a treatment; it is neglect.** Every acceptance must have: a named business owner, a documented rationale, compensating controls where applicable, an expiration date, and a review commitment.
 
 ### 9.9 Worked Example: Risk Register Entry
 
@@ -747,7 +747,7 @@ Cascading changes from a cybersecurity tolerance adjustment are tracked in the i
 
 > **Purpose**
 >
-> This worked example shows how a fictitious organization — Contoso Energy Solutions ($1.2B revenue, NERC-CIP Low + SOX scope) — calibrates cybersecurity tolerance bands from business inputs. First-time adopters can use this as a template for their own calibration.
+> This worked example shows how a fictitious organization, Contoso Energy Solutions ($1.2B revenue, NERC-CIP Low + SOX scope), calibrates cybersecurity tolerance bands from business inputs. First-time adopters can use this as a template for their own calibration.
 
 #### 12.6.1 Business Profile
 
@@ -771,7 +771,7 @@ Cascading changes from a cybersecurity tolerance adjustment are tracked in the i
 - Trend: incident frequency stable, severity increasing (ransomware was new)
 
 **B. Threat landscape:**
-- Sector: Energy/Utilities — targeted by state-sponsored and ransomware groups
+- Sector: Energy/Utilities, targeted by state-sponsored and ransomware groups
 - Top TTPs: Initial Access via VPN/vendor, Lateral Movement via RDP, Data Exfiltration via cloud storage
 - KEV exploits targeting utility sector: 4 in trailing 12 months
 
