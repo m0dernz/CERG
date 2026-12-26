@@ -46,7 +46,15 @@ The SOX ITGC Lead owns the organization's IT General Controls compliance for Sar
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the SOX ITGC compliance program: control scoping, design assessment, operating effectiveness testing, and deficiency management - Maintain the SOX ITGC Operational Package: control matrix, test scripts, evidence requirements, and audit coordination materials - Manage the ITGC evidence library: ensure every in-scope control has current, testable evidence - Coordinate SOX ITGC audits: external auditor logistics, evidence production, walkthrough facilitation, and deficiency response - Track ITGC deficiencies: remediation plans, compensating controls, and retesting schedules - Partner with IT operations, application owners, and business process owners to ensure controls are designed and operated as documented - Integrate SOX ITGC requirements with the broader CERG control baseline and evidence library - Report ITGC compliance posture to the Governance Pillar Leader and CISO - Monitor changes to financially relevant systems and assess impact on the ITGC control scope
+- Own the SOX ITGC compliance program: control scoping, design assessment, operating effectiveness testing, and deficiency management
+- Maintain the SOX ITGC Operational Package: control matrix, test scripts, evidence requirements, and audit coordination materials
+- Manage the ITGC evidence library: ensure every in-scope control has current, testable evidence
+- Coordinate SOX ITGC audits: external auditor logistics, evidence production, walkthrough facilitation, and deficiency response
+- Track ITGC deficiencies: remediation plans, compensating controls, and retesting schedules
+- Partner with IT operations, application owners, and business process owners to ensure controls are designed and operated as documented
+- Integrate SOX ITGC requirements with the broader CERG control baseline and evidence library
+- Report ITGC compliance posture to the Governance Pillar Leader and CISO
+- Monitor changes to financially relevant systems and assess impact on the ITGC control scope
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in SOX ITGC requirements: access management, change management, computer operations, and program development controls - IT audit methodology: control design assessment, operating effectiveness testing, sampling, and deficiency evaluation - COSO and COBIT frameworks - External auditor coordination and relationship management - IT general controls across ERP systems, databases, operating systems, and network infrastructure - Integration of SOX ITGC with broader cybersecurity controls to avoid duplicate testing
+- Deep expertise in SOX ITGC requirements: access management, change management, computer operations, and program development controls
+- IT audit methodology: control design assessment, operating effectiveness testing, sampling, and deficiency evaluation
+- COSO and COBIT frameworks
+- External auditor coordination and relationship management
+- IT general controls across ERP systems, databases, operating systems, and network infrastructure
+- Integration of SOX ITGC with broader cybersecurity controls to avoid duplicate testing
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 7-15+ years in IT audit, SOX compliance, or information security governance - Bachelor's degree in accounting, information systems, or a related field - Relevant certifications: CISA, CISSP, CPA, or equivalent
+- 7-15+ years in IT audit, SOX compliance, or information security governance
+- Bachelor's degree in accounting, information systems, or a related field
+- Relevant certifications: CISA, CISSP, CPA, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +142,7 @@ Competency expectations for this role follow the Governance pillar behavioral an
 
 ## 10. Success Profile
 
-A SOX ITGC Lead is successful when ITGC audits are boring — no material weaknesses, no significant deficiencies, no surprises. Key indicators: control testing pass rates are above 90% with a clear trend line; control deficiencies are identified by internal testing before the external auditors find them; remediation plans for any control failures are documented and tracked; SOD conflicts are identified and remediated proactively. The lead ensures that ITGC is a well-oiled machine that the external auditors trust.
+A SOX ITGC Lead is successful when ITGC audits are boring: no material weaknesses, no significant deficiencies, no surprises. Key indicators: control testing pass rates are above 90% with a clear trend line; control deficiencies are identified by internal testing before the external auditors find them; remediation plans for any control failures are documented and tracked; SOD conflicts are identified and remediated proactively. The lead ensures that ITGC is a well-oiled machine that the external auditors trust.
 
 ## 11. Career Path
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
