@@ -46,7 +46,15 @@ The Application Security Engineer owns application security: the tools, rulesets
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Govern application security testing tooling: SAST, DAST, SCA, container scanning, and API security testing - Define and enforce secure development gates in CI/CD pipelines - Lead threat modeling for in-house applications per the Threat Modeling Procedure - Review application architectures for security adequacy during the architecture review process - Own the security assessment of in-house AI systems, including prompt injection, data leakage, excessive agency, and model supply chain risks - Maintain the Secure Software Development and Application Security Standard and the Artificial Intelligence Security Standard - Triage and prioritize application security findings, working with development teams on remediation - Develop and deliver secure coding guidance and training materials for development teams - Support incident response for application-level compromises: injection attacks, authentication bypass, data exfiltration via application vulnerabilities
+- Govern application security testing tooling: SAST, DAST, SCA, container scanning, and API security testing
+- Define and enforce secure development gates in CI/CD pipelines
+- Lead threat modeling for in-house applications per the Threat Modeling Procedure
+- Review application architectures for security adequacy during the architecture review process
+- Own the security assessment of in-house AI systems, including prompt injection, data leakage, excessive agency, and model supply chain risks
+- Maintain the Secure Software Development and Application Security Standard and the Artificial Intelligence Security Standard
+- Triage and prioritize application security findings, working with development teams on remediation
+- Develop and deliver secure coding guidance and training materials for development teams
+- Support incident response for application-level compromises: injection attacks, authentication bypass, data exfiltration via application vulnerabilities
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in application security testing: SAST, DAST, SCA, IAST, RASP - Secure coding practices across multiple languages and frameworks - Threat modeling methodologies (STRIDE, PASTA, attack trees) - OWASP Top 10, OWASP ASVS, and OWASP API Security Top 10 - CI/CD pipeline security and DevSecOps practices - AI/ML security: OWASP Top 10 for LLM Applications, model supply chain risks, prompt injection defenses - Web application architecture: microservices, APIs, SPAs, serverless
+- Deep expertise in application security testing: SAST, DAST, SCA, IAST, RASP
+- Secure coding practices across multiple languages and frameworks
+- Threat modeling methodologies (STRIDE, PASTA, attack trees)
+- OWASP Top 10, OWASP ASVS, and OWASP API Security Top 10
+- CI/CD pipeline security and DevSecOps practices
+- AI/ML security: OWASP Top 10 for LLM Applications, model supply chain risks, prompt injection defenses
+- Web application architecture: microservices, APIs, SPAs, serverless
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,10 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-12+ years in application security or secure software development - Bachelor's degree in computer science or equivalent development experience - Relevant certifications: GWEB, CSSLP, OSWE, or equivalent - Development experience in at least one modern language/framework preferred
+- 3-12+ years in application security or secure software development
+- Bachelor's degree in computer science or equivalent development experience
+- Relevant certifications: GWEB, CSSLP, OSWE, or equivalent
+- Development experience in at least one modern language/framework preferred
 
 ### 7.2 Certifications
 
@@ -143,7 +160,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
