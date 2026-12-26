@@ -46,7 +46,15 @@ The Cloud Security Engineer owns cloud and SaaS platform security. They design, 
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Design and maintain cloud security reference architecture, including landing zone controls, network segmentation, identity integration, and logging - Govern cloud security posture management (CSPM): policy definition, alert triage, and remediation tracking - Review infrastructure-as-code (Terraform, CloudFormation, Bicep) for security adequacy before deployment - Own the security configuration of SaaS platforms, including email, messaging, and collaboration tools - Discover and assess shadow-IT and shadow-AI usage through cloud signals and CASB tooling - Partner with IT and DevOps teams to embed security controls into CI/CD pipelines - Contribute to the IT / Cloud / SaaS Security Standard and maintain its cloud-specific requirements - Support architecture review for projects with cloud components, providing cloud-specific threat and control analysis - Investigate and respond to cloud security incidents in coordination with the Incident Response team
+- Design and maintain cloud security reference architecture, including landing zone controls, network segmentation, identity integration, and logging
+- Govern cloud security posture management (CSPM): policy definition, alert triage, and remediation tracking
+- Review infrastructure-as-code (Terraform, CloudFormation, Bicep) for security adequacy before deployment
+- Own the security configuration of SaaS platforms, including email, messaging, and collaboration tools
+- Discover and assess shadow-IT and shadow-AI usage through cloud signals and CASB tooling
+- Partner with IT and DevOps teams to embed security controls into CI/CD pipelines
+- Contribute to the IT / Cloud / SaaS Security Standard and maintain its cloud-specific requirements
+- Support architecture review for projects with cloud components, providing cloud-specific threat and control analysis
+- Investigate and respond to cloud security incidents in coordination with the Incident Response team
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in at least one major cloud platform (AWS, Azure, GCP); working knowledge of a second - Infrastructure-as-code proficiency: Terraform, CloudFormation, or equivalent - Cloud-native security tooling: CSPM, CWPP, CIEM, cloud network security - Identity and access management in cloud contexts: IAM, federation, service accounts, workload identity - Container and serverless security - SaaS security assessment and configuration management - Scripting and automation (Python, PowerShell, or equivalent)
+- Deep expertise in at least one major cloud platform (AWS, Azure, GCP); working knowledge of a second
+- Infrastructure-as-code proficiency: Terraform, CloudFormation, or equivalent
+- Cloud-native security tooling: CSPM, CWPP, CIEM, cloud network security
+- Identity and access management in cloud contexts: IAM, federation, service accounts, workload identity
+- Container and serverless security
+- SaaS security assessment and configuration management
+- Scripting and automation (Python, PowerShell, or equivalent)
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-12+ years in cybersecurity or cloud engineering, with increasing cloud security focus - Bachelor's degree in a relevant technical field or equivalent experience - Relevant certifications: AWS Certified Security, Azure Security Engineer, CCSP, or equivalent
+- 3-12+ years in cybersecurity or cloud engineering, with increasing cloud security focus
+- Bachelor's degree in a relevant technical field or equivalent experience
+- Relevant certifications: AWS Certified Security, Azure Security Engineer, CCSP, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +143,7 @@ Competency expectations for this role follow the Engineering pillar behavioral a
 
 ## 10. Success Profile
 
-A Cloud Security Engineer is successful when cloud and SaaS platforms are designed, deployed, and operated with security embedded, not bolted on. Key indicators: every cloud landing zone ships with guardrails, not gates; CSPM posture is green and findings are triaged within SLA; IaC reviews are fast, consistent, and rarely find the same issue twice; Engineering teams treat security as part of the deployment pipeline, not a separate review step. The engineer is the person project teams seek out for cloud security advice — and that advice is actioned, not debated.
+A Cloud Security Engineer is successful when cloud and SaaS platforms are designed, deployed, and operated with security embedded, not bolted on. Key indicators: every cloud landing zone ships with guardrails, not gates; CSPM posture is green and findings are triaged within SLA; IaC reviews are fast, consistent, and rarely find the same issue twice; Engineering teams treat security as part of the deployment pipeline, not a separate review step. The engineer is the person project teams seek out for cloud security advice, and that advice is actioned, not debated.
 
 ## 11. Career Path
 
@@ -143,7 +159,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
