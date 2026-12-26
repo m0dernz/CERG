@@ -33,7 +33,7 @@
 
 This form records a formal **risk acceptance** decision under the authority framework defined in [`CERG-GOV-RMF-001`](../governance/CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. It is used when leadership chooses to accept residual risk rather than mitigate, transfer, or avoid it. 
 
-**This form is for risk acceptances only.** For deviations from policy or standards (where the control itself is not implemented as written), use the Security Exception Request Form [`CERG-TMPL-RM-002`](CERG-TMPL-RM-002_Security_Exception_Request_Form.md) — which follows the Governance-tracked exception register workflow.
+**This form is for risk acceptances only.** For deviations from policy or standards (where the control itself is not implemented as written), use the Security Exception Request Form [`CERG-TMPL-RM-002`](CERG-TMPL-RM-002_Security_Exception_Request_Form.md), which follows the Governance-tracked exception register workflow.
 
 **Key distinction per RMF-001 §9.7a:**
 - **Policy Exception** (→ TMPL-RM-002): A specific control or standard cannot be met. Governance approves. Risk assesses. The exception lives in the exception register.
