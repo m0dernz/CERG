@@ -31,7 +31,7 @@
 
 This guide is for teams of 8 people or fewer who want to run CERG as their operating model. It assumes you have read the [Adoption Safety Guide](CERG-GOV-IMP-002_Adoption_Safety_Guide.md) and confirmed the prerequisites in §1.
 
-The full CERG corpus includes full-scale examples for mature programs operating at NIST CSF Adaptive maturity. Those examples are an upper-bound reference, not a staffing prescription. This guide describes the lower bound — what a small team can actually operate without burning out.
+The full CERG corpus includes full-scale examples for mature programs operating at NIST CSF Adaptive maturity. Those examples are an upper-bound reference, not a staffing prescription. This guide describes the lower bound: what a small team can actually operate without burning out.
 
 **The rule:** adopt fewer documents, run a lighter cadence, produce simpler evidence, and add complexity only when the team grows or the risk demands it.
 
@@ -159,7 +159,7 @@ The full calendar (CAL-001) assumes a mature, staffed program. Scale it down.
 
 ## 4. Role Consolidation Map
 
-A small team covers the canonical role roster by consolidating roles. The map below is one example — adapt it to your team's skills. Document your actual assignments in the Decision Log.
+A small team covers the canonical role roster by consolidating roles. The map below is one example: adapt it to your team's skills. Document your actual assignments in the Decision Log.
 
 | Person | Canonical Roles Consolidated | Primary Family |
 |--------|------------------------------|----------------|
@@ -203,7 +203,7 @@ A simple table mapping your actual people to canonical roles. Example:
 
 ### Record 3: Asset Inventory Extract
 
-Do not build a full CMDB. Start with a spreadsheet. List every system you know about. If you do not know about it, write "unknown" in the owner column — that is your first finding.
+Do not build a full CMDB. Start with a spreadsheet. List every system you know about. If you do not know about it, write "unknown" in the owner column: that is your first finding.
 
 | Asset | Type | Owner | Classification | Criticality | In Scope? |
 |-------|------|-------|---------------|-------------|-----------|
@@ -316,7 +316,7 @@ After 30 days of operating CERG with a small team, you should be able to answer 
 
 ## 7. Manual Fallback Schemas
 
-If you do not have a GRC platform, ticketing system, or evidence management tool, use spreadsheets. These schemas define the minimum columns for each record type. Add columns as needed — do not remove the ones listed.
+If you do not have a GRC platform, ticketing system, or evidence management tool, use spreadsheets. These schemas define the minimum columns for each record type. Add columns as needed; do not remove the ones listed.
 
 ### Risk Register Spreadsheet
 
@@ -516,7 +516,7 @@ Create this folder structure in your shared drive, document management system, o
 - Evidence freshness is checked at the monthly review. Stale evidence is flagged.
 - The evidence index spreadsheet (§7) maps every file to a control.
 - Start with the folders you have evidence for. Empty folders remind you what is missing.
-- If you have a GRC platform, migrate the spreadsheets into it when you outgrow manual management. The structure stays the same — the tool changes.
+- If you have a GRC platform, migrate the spreadsheets into it when you outgrow manual management. The structure stays the same; the tool changes.
 
 ---
 
