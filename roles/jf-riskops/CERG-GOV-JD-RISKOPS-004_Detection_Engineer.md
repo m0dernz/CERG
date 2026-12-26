@@ -46,7 +46,15 @@ The Detection Engineer owns detection-rule authoring, MITRE ATT&CK coverage, and
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Author, test, and deploy detection rules across SIEM, EDR, NDR, and cloud detection platforms - Map detection coverage to MITRE ATT&CK and maintain the coverage matrix - Tune detection rules to reduce false positives while maintaining true-positive sensitivity - Translate threat intelligence into detection content: new rules, updated logic, expanded data sources - Incorporate adversarial testing findings: write detections for the TTPs the red team successfully executed - Govern the detection lifecycle: new rule authoring, testing, deployment, performance monitoring, tuning, and retirement - Hand off confirmed detections to the Incident Response team per the defined procedure - Maintain and improve the logging and monitoring coverage required to support detection content - Contribute to the Logging, Monitoring, and Detection Standard
+- Author, test, and deploy detection rules across SIEM, EDR, NDR, and cloud detection platforms
+- Map detection coverage to MITRE ATT&CK and maintain the coverage matrix
+- Tune detection rules to reduce false positives while maintaining true-positive sensitivity
+- Translate threat intelligence into detection content: new rules, updated logic, expanded data sources
+- Incorporate adversarial testing findings: write detections for the TTPs the red team successfully executed
+- Govern the detection lifecycle: new rule authoring, testing, deployment, performance monitoring, tuning, and retirement
+- Hand off confirmed detections to the Incident Response team per the defined procedure
+- Maintain and improve the logging and monitoring coverage required to support detection content
+- Contribute to the Logging, Monitoring, and Detection Standard
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- SIEM expertise: Splunk, Elastic, Microsoft Sentinel, or equivalent - Detection rule authoring: Sigma, KQL, SPL, YARA, YARA-L - MITRE ATT&CK framework fluency: technique-level understanding and mapping - Log analysis: Windows Event Log, Sysmon, network traffic, cloud audit logs, endpoint telemetry - Understanding of adversary TTPs and how they manifest in logs - Scripting and automation: Python, PowerShell, or equivalent - Data engineering: understanding of log pipelines, data normalization, and detection architecture
+- SIEM expertise: Splunk, Elastic, Microsoft Sentinel, or equivalent
+- Detection rule authoring: Sigma, KQL, SPL, YARA, YARA-L
+- MITRE ATT&CK framework fluency: technique-level understanding and mapping
+- Log analysis: Windows Event Log, Sysmon, network traffic, cloud audit logs, endpoint telemetry
+- Understanding of adversary TTPs and how they manifest in logs
+- Scripting and automation: Python, PowerShell, or equivalent
+- Data engineering: understanding of log pipelines, data normalization, and detection architecture
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-12+ years in cybersecurity, security operations, or detection engineering - Bachelor's degree in a relevant technical field or equivalent experience - Relevant certifications: GCIH, GCIA, GMON, GCDA, or equivalent
+- 3-12+ years in cybersecurity, security operations, or detection engineering
+- Bachelor's degree in a relevant technical field or equivalent experience
+- Relevant certifications: GCIH, GCIA, GMON, GCDA, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +159,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
