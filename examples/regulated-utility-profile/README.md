@@ -41,7 +41,7 @@ If your organization matches this profile, use it as a starting point for your
 
 At this scale, the workload is substantial across all three pillars.
 
-**Engineering** carries approximately 125 active project engagements per year with roughly 40 running concurrently, spanning IT infrastructure, enterprise applications, OT modernization, cloud migrations, and third-party integrations. Engineers are aligned to specific business verticals (generation, transmission, distribution, enterprise IT, corporate functions) and develop fluency in the systems they support — a generation-aligned engineer who doesn't understand how a historian feeds an EMS is less effective.
+**Engineering** carries approximately 125 active project engagements per year with roughly 40 running concurrently, spanning IT infrastructure, enterprise applications, OT modernization, cloud migrations, and third-party integrations. Engineers are aligned to specific business verticals (generation, transmission, distribution, enterprise IT, corporate functions) and develop fluency in the systems they support: a generation-aligned engineer who doesn't understand how a historian feeds an EMS is less effective.
 
 **Risk** operates at equivalent velocity. The vendor risk program covers more than 2,500 active vendors. Exposure management covers more than 100,000 assets across enterprise IT, OT networks, substations, and cloud environments, with OT-safe scanning disciplines. Penetration testing and red team operations run on continuous cycles across IT and OT targets. Threat intelligence is a production function with ICS/OT-specific coverage given bulk electric system exposure.
 
