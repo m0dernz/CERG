@@ -72,7 +72,7 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 - Digital forensics: disk forensics, memory forensics, network forensics, mobile device forensics, cloud forensics
 - Malware analysis: static analysis, dynamic analysis, reverse engineering, sandboxing
 - Evidence handling: forensic imaging, chain of custody, evidence preservation, documentation standards
-- Operating system internals: Windows, Linux, macOS — file systems, registry, logs, artifacts, persistence mechanisms
+- Operating system internals: Windows, Linux, macOS: file systems, registry, logs, artifacts, persistence mechanisms
 - Network analysis: packet capture (PCAP) analysis, network flow analysis, proxy and firewall log analysis
 - Log analysis: SIEM platforms, centralized logging, log correlation, timestamp normalization
 - Legal and regulatory frameworks: rules of evidence, e-discovery, witness testimony, data privacy laws
@@ -149,7 +149,7 @@ The two Adjacent Incident Response roles are out of scope for the CERG Competenc
 
 ## 10. Success Profile
 
-A Lead Investigator is successful when every investigation produces defensible findings that stand up to legal and regulatory scrutiny. Key indicators: evidence is collected and preserved with a complete chain of custody; the investigation timeline is documented and repeatable; findings are specific enough that the organization can act on them; post-incident reports are structured, complete, and filed within SLA. The investigator's work ensures that the organization can explain exactly what happened, when, and why — to a regulator, a court, or the board.
+A Lead Investigator is successful when every investigation produces defensible findings that stand up to legal and regulatory scrutiny. Key indicators: evidence is collected and preserved with a complete chain of custody; the investigation timeline is documented and repeatable; findings are specific enough that the organization can act on them; post-incident reports are structured, complete, and filed within SLA. The investigator's work ensures that the organization can explain exactly what happened, when, and why: to a regulator, a court, or the board.
 
 ## 11. Career Path
 
