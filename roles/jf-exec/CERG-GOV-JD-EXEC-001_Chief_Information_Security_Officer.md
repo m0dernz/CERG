@@ -46,7 +46,16 @@ The CISO is the senior-most cybersecurity executive, accountable for the organiz
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Set the cybersecurity strategy and multi-year roadmap, aligned to business objectives and the threat landscape - Report cybersecurity posture, material risks, and program health to executive leadership and the board at least quarterly - Hold final approval authority on High and Critical risk acceptance decisions per the Risk Management Framework - Lead the CISO organization: CERG (Engineering, Risk, Governance), Security Awareness, and Incident Response - Own the Cybersecurity Policy and the CERG Framework, ensuring they remain current and authoritative - Approve the cybersecurity budget and resource allocation across all functions - Represent the organization's cybersecurity posture to regulators, auditors, industry peers, and public stakeholders - Chair the Cyber Oversight Group and ensure cross-functional risk treatment alignment - Develop the cybersecurity leadership bench and ensure succession readiness for critical roles - Serve as the ultimate escalation point for cybersecurity incidents, regulatory findings, and unresolved cross-pillar disputes
+- Set the cybersecurity strategy and multi-year roadmap, aligned to business objectives and the threat landscape
+- Report cybersecurity posture, material risks, and program health to executive leadership and the board at least quarterly
+- Hold final approval authority on High and Critical risk acceptance decisions per the Risk Management Framework
+- Lead the CISO organization: CERG (Engineering, Risk, Governance), Security Awareness, and Incident Response
+- Own the Cybersecurity Policy and the CERG Framework, ensuring they remain current and authoritative
+- Approve the cybersecurity budget and resource allocation across all functions
+- Represent the organization's cybersecurity posture to regulators, auditors, industry peers, and public stakeholders
+- Chair the Cyber Oversight Group and ensure cross-functional risk treatment alignment
+- Develop the cybersecurity leadership bench and ensure succession readiness for critical roles
+- Serve as the ultimate escalation point for cybersecurity incidents, regulatory findings, and unresolved cross-pillar disputes
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +65,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 Â
 
 ### 5.1 Domain Expertise
 
-- Deep understanding of cybersecurity risk management, governance, and operational models - Executive communication: ability to translate technical risk into business terms for boards, regulators, and non-technical executives - Strategic leadership: demonstrated ability to build and lead multi-function cybersecurity organizations - Regulatory fluency across the frameworks in the organization's scope (e.g., NIST, NERC-CIP, CMMC, SOX, ISO 27001) - Budget and resource management at organizational scale - Crisis leadership: ability to guide the organization through significant security incidents - Industry engagement: active in cybersecurity leadership forums, threat-sharing communities, or regulatory working groups
+- Deep understanding of cybersecurity risk management, governance, and operational models
+- Executive communication: ability to translate technical risk into business terms for boards, regulators, and non-technical executives
+- Strategic leadership: demonstrated ability to build and lead multi-function cybersecurity organizations
+- Regulatory fluency across the frameworks in the organization's scope (e.g., NIST, NERC-CIP, CMMC, SOX, ISO 27001)
+- Budget and resource management at organizational scale
+- Crisis leadership: ability to guide the organization through significant security incidents
+- Industry engagement: active in cybersecurity leadership forums, threat-sharing communities, or regulatory working groups
 
 ### 5.2 Technical Skills
 
@@ -94,7 +109,11 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 15+ years in cybersecurity or IT risk management, with 8+ years in senior leadership roles - Bachelor's degree in a relevant field; advanced degree (MBA, MS) preferred - Relevant certifications: CISSP, CISM, or equivalent - Experience reporting to a board or board committee - Experience with at least two of: NERC-CIP regulated environments, defense industrial base / CMMC, public company SOX ITGC, critical infrastructure
+- 15+ years in cybersecurity or IT risk management, with 8+ years in senior leadership roles
+- Bachelor's degree in a relevant field; advanced degree (MBA, MS) preferred
+- Relevant certifications: CISSP, CISM, or equivalent
+- Experience reporting to a board or board committee
+- Experience with at least two of: NERC-CIP regulated environments, defense industrial base / CMMC, public company SOX ITGC, critical infrastructure
 
 ### 7.2 Certifications
 
