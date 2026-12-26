@@ -220,7 +220,7 @@ Add:
 - Metrics and reporting.
 - Evidence quality and audit procedure.
 
-For worked examples of how the three pillars produce outcomes together, see the [Day in the Life examples](../examples/day-in-the-life/README.md) — Stories 1, 2, 3, 5, and 7 cover the most common Standard-team situations.
+For worked examples of how the three pillars produce outcomes together, see the [Day in the Life examples](../examples/day-in-the-life/README.md): Stories 1, 2, 3, 5, and 7 cover the most common Standard-team situations.
 
 ### 6.3 CERG Regulated
 
@@ -236,7 +236,7 @@ Add the applicable package:
 | ISO 27001 | ISO operational package, control baseline, SoA support |
 | Privacy | Privacy and data protection operational package, data governance standard |
 
-For regulator-facing walkthroughs, see the [Day in the Life examples](../examples/day-in-the-life/README.md) — Story 3 (audit request) and Story 6 (third-party incident notification) are written so a regulated audience can map them straight to their own audit and notification obligations.
+For regulator-facing walkthroughs, see the [Day in the Life examples](../examples/day-in-the-life/README.md): Story 3 (audit request) and Story 6 (third-party incident notification) are written so a regulated audience can map them straight to their own audit and notification obligations.
 
 ---
 
