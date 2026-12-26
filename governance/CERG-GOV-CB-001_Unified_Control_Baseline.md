@@ -90,7 +90,7 @@ CERG uses [NIST 800-53r5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) co
 
 ## 4. Implementation Statuses
 
-Every control entry in the baseline carries one of the following statuses. The set is intentionally small, it survives audits in every framework CERG must support.
+Every control entry in the baseline carries one of the following statuses. The set is intentionally small. It survives audits in every framework CERG must support.
 
 | **Status** | Published | **Evidence Expected** |
 |---|---|---|
@@ -262,7 +262,7 @@ Section 6 entries below are organized by family and reference the subordinate st
 
 ## 7. Control Status Decision Tree
 
-Use this decision tree to assign honest control implementation statuses. Optimistic status inflation is the most common control failure mode — marking a control "Implemented" without evidence hides the gap from everyone, including yourself.
+Use this decision tree to assign honest control implementation statuses. Optimistic status inflation is the most common control failure mode: marking a control "Implemented" without evidence hides the gap from everyone, including yourself.
 
 ```
 Is the control applicable to your environment?
@@ -289,7 +289,7 @@ Is the control applicable to your environment?
 
 ### 7.1 Control Inheritance and Shared Responsibility
 
-Cloud, SaaS, MSP, and OT vendor relationships create shared control environments. "Inherited" is not a free pass — it requires provider evidence AND your own complementary controls.
+Cloud, SaaS, MSP, and OT vendor relationships create shared control environments. "Inherited" is not a free pass; it requires provider evidence AND your own complementary controls.
 
 | Responsibility | Who Does What | Evidence Required |
 |---------------|--------------|-------------------|
