@@ -210,7 +210,7 @@ The CERG framework defines which system is authoritative for each type of operat
 |-----------|----------------|-------|
 | Policy, standards, procedures, plans | CERG markdown repository | The .md files in this repo. Word/PDF exports are copies. If they disagree, the .md wins. |
 | Risk register entries, exception records | GRC system or designated spreadsheet | The risk register is the single authoritative record of organizational risk. Other systems (ticketing, spreadsheets) are views into it. |
-| Asset inventory | CMDB or asset management system | The authoritative inventory. If CERG asset-related content (e.g., F-03 evidence) disagrees with CMDB, investigate — do not assume either is correct. |
+| Asset inventory | CMDB or asset management system | The authoritative inventory. If CERG asset-related content (e.g., F-03 evidence) disagrees with CMDB, investigate; do not assume either is correct. |
 | Access review population, identity source | IAM platform or HRIS | Identity data comes from the IdP and HRIS. Access review evidence from CERG should reference the source population. |
 | Log data | SIEM or data lake | Evidence of logging coverage comes from the SIEM, not from a policy document. |
 | Audit evidence | Evidence repository (as structured per IMP-003 §8) | The evidence library is the authoritative collection. GRC records reference files in the library. |
@@ -262,7 +262,7 @@ When a document is identified for retirement:
    - Document ID and title being retired
    - Retirement criteria met (from the table above)
    - Effective date of retirement
-   - Superseding document (if any) — ID, title, location
+   - Superseding document (if any): ID, title, location
    - Migration guidance (see §4.4.3)
    - Contact for questions or dispute
 
@@ -335,7 +335,7 @@ The Owner field in each document's metadata assigns accountability for review in
 
 - **Per-role JD documents** (CERG-GOV-JD-*): Owned by the Pillar Leader of the role's pillar, not by Governance Pillar Leader. Example: Cloud Security Engineer (SECENG-001) is owned by Engineering Pillar Leader.
 - **Family index documents** (CERG-GOV-JD-*-000): Owned by the Pillar Leader of the family's primary pillar.
-- **Machine-readable artifacts** (machine-readable/*.yaml): Governed collectively by METADATA.yaml. The Governance Pillar Leader (Document Control) owns the METADATA.yaml. Individual YAML files are regenerated from source — the source document owner is accountable for the content.
+- **Machine-readable artifacts** (machine-readable/*.yaml): Governed collectively by METADATA.yaml. The Governance Pillar Leader (Document Control) owns the METADATA.yaml. Individual YAML files are regenerated from source; the source document owner is accountable for the content.
 - **Single-owner rule:** No individual may be listed as Owner of more than 15 Tier 1 or Tier 2 documents. If a role would exceed this threshold, delegate ownership to the relevant Pillar Leader or domain expert.
 
 Review initiation is the Owner's responsibility. If a scheduled review is missed by more than 30 days, the Document Control function creates a Finding Record and escalates to the Governance Pillar Leader.
@@ -534,7 +534,7 @@ The `examples/` directory contains narrative walkthroughs and adoption profiles.
 
 | Example | Purpose | Format |
 |---|---|---|
-| `examples/day-in-the-life/README.md` | Narrative walkthroughs of how the three pillars produce outcomes together — intake, vulnerability, audit, cloud launch, access review, third-party incident, AI rollout, CERG Lite exposure triage, control-intent implementation, new-CISO onboarding, and OT maintenance-window patch deferral | Markdown stories with step tables and operational output lists |
+| `examples/day-in-the-life/README.md` | Narrative walkthroughs of how the three pillars produce outcomes together: intake, vulnerability, audit, cloud launch, access review, third-party incident, AI rollout, CERG Lite exposure triage, control-intent implementation, new-CISO onboarding, and OT maintenance-window patch deferral | Markdown stories with step tables and operational output lists |
 | `examples/regulated-utility-profile/` | A filled-in sample of [CERG-GOV-VAR-001](CERG-GOV-VAR-001_Organization_Adaptation_Profile.md) for a regulated utility sector organization | Adapted profile |
 
 Examples are illustrative, not normative. They may be updated outside the V1 review cycle and may reference planned V1.x documents with explicit `(Planned)` markers.
