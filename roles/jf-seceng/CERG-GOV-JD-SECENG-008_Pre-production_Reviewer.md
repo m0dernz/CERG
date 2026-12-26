@@ -46,7 +46,13 @@ The Pre-production Reviewer is a rotated Engineering role, not a permanent posit
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own and maintain the pre-production review checklist, keeping it current with evolving standards and threat landscape - Conduct pre-production reviews for systems approaching go-live: verify that architecture review findings are closed, vulnerability scans are clean or accepted, threat model findings are resolved, and handoff documentation is complete - Sign off on go-live readiness, confirming that the system meets the security bar defined in the Architecture Review Procedure - Escalate unresolved pre-production findings to the Engineering Pillar Leader and the project's Executive Sponsor - Ensure the post-go-live operations team receives a complete security handoff package: known risks, accepted findings, monitoring requirements, incident response contacts, and configuration documentation - Coordinate with Risk to confirm that pre-production vulnerability scans and adversarial testing results meet the defined bar - Coordinate with Governance to confirm that compliance-required evidence is collected before go-live
+- Own and maintain the pre-production review checklist, keeping it current with evolving standards and threat landscape
+- Conduct pre-production reviews for systems approaching go-live: verify that architecture review findings are closed, vulnerability scans are clean or accepted, threat model findings are resolved, and handoff documentation is complete
+- Sign off on go-live readiness, confirming that the system meets the security bar defined in the Architecture Review Procedure
+- Escalate unresolved pre-production findings to the Engineering Pillar Leader and the project's Executive Sponsor
+- Ensure the post-go-live operations team receives a complete security handoff package: known risks, accepted findings, monitoring requirements, incident response contacts, and configuration documentation
+- Coordinate with Risk to confirm that pre-production vulnerability scans and adversarial testing results meet the defined bar
+- Coordinate with Governance to confirm that compliance-required evidence is collected before go-live
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +62,11 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Broad cybersecurity engineering knowledge across multiple domains (cloud, identity, application, endpoint) - Deep familiarity with the CERG Architecture Review Procedure and pre-production review process - Ability to evaluate security findings in context: what is truly blocking versus what can be accepted and tracked - Strong written communication: the pre-production review sign-off is a durable record that may be reviewed by auditors - Sufficient seniority to push back on project pressure to go live with unresolved material findings
+- Broad cybersecurity engineering knowledge across multiple domains (cloud, identity, application, endpoint)
+- Deep familiarity with the CERG Architecture Review Procedure and pre-production review process
+- Ability to evaluate security findings in context: what is truly blocking versus what can be accepted and tracked
+- Strong written communication: the pre-production review sign-off is a durable record that may be reviewed by auditors
+- Sufficient seniority to push back on project pressure to go live with unresolved material findings
 
 ### 5.2 Technical Skills
 
@@ -94,7 +104,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- An active CERG Engineer at S2 or above, nominated by the Engineering Pillar Leader - Rotation period: typically 6-12 months - No additional certifications required beyond the engineer's existing qualifications
+- An active CERG Engineer at S2 or above, nominated by the Engineering Pillar Leader
+- Rotation period: typically 6-12 months
+- No additional certifications required beyond the engineer's existing qualifications
 
 ### 7.2 Certifications
 
@@ -143,7 +155,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
