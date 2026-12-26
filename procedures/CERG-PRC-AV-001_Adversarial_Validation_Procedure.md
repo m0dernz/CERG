@@ -497,10 +497,10 @@ This section defines the post-engagement systemic analysis that converts adversa
 
 After every adversarial validation engagement, the Adversarial Testing Lead produces two outputs: a findings report (existing) and a systemic analysis (new). The systemic analysis answers four questions:
 
-1. **Which findings share a common root cause?** Example: four findings relate to default credentials on newly provisioned systems : the provisioning process does not enforce credential rotation. This is not four separate problems; it is one systemic weakness manifesting in four locations.
-2. **Which findings indicate a standard or procedure gap?** Example: DMZ web servers all had the same TLS misconfiguration : STD-CFG-001 or STD-NET-001 does not specify DMZ TLS requirements clearly enough.
-3. **Which findings indicate a control effectiveness gap?** Example: WAF was deployed per CB-001 but three bypass techniques worked : the WAF control is Implemented but not effective (per CEF-001).
-4. **Which findings indicate a detection gap?** Example: testers pivoted laterally for four hours without an alert : detection rules need updating for the observed technique chain.
+1. **Which findings share a common root cause?** Example: four findings relate to default credentials on newly provisioned systems: the provisioning process does not enforce credential rotation. This is not four separate problems; it is one systemic weakness manifesting in four locations.
+2. **Which findings indicate a standard or procedure gap?** Example: DMZ web servers all had the same TLS misconfiguration: STD-CFG-001 or STD-NET-001 does not specify DMZ TLS requirements clearly enough.
+3. **Which findings indicate a control effectiveness gap?** Example: WAF was deployed per CB-001 but three bypass techniques worked: the WAF control is Implemented but not effective (per CEF-001).
+4. **Which findings indicate a detection gap?** Example: testers pivoted laterally for four hours without an alert: detection rules need updating for the observed technique chain.
 
 ### 11.2 Systemic Finding Routing
 
@@ -525,7 +525,7 @@ At the next adversarial validation engagement of the same type, scope, or target
 
 > **The Recurrence Test**
 >
-> An assessor reviewing two consecutive pen test reports should see: (a) the specific vulnerabilities from the prior test are closed, AND (b) the systemic weakness that produced them no longer produces new findings of the same class. If the second report finds different specific vulnerabilities but the same systemic root cause : different default credentials on different systems : the improvement failed. The program that only fixes individual findings and never the systemic cause is operating at Repeatable, not Adaptive.
+> An assessor reviewing two consecutive pen test reports should see: (a) the specific vulnerabilities from the prior test are closed, AND (b) the systemic weakness that produced them no longer produces new findings of the same class. If the second report finds different specific vulnerabilities but the same systemic root cause (different default credentials on different systems): the improvement failed. The program that only fixes individual findings and never the systemic cause is operating at Repeatable, not Adaptive.
 
 ### 11.4 Annual Trend Analysis
 
