@@ -55,7 +55,7 @@ This procedure applies to:
 
 > **Undocumented Risk Is Accepted Risk Without an Owner**
 >
-> Every organization has more risk than it has time to remediate. The question is not whether risk exists, it is whether the organization has a documented, owned, and reviewed posture toward each one. An undocumented risk that materializes into an incident leaves no audit trail of what was known, who knew it, or why nothing was done. CERG treats the risk register as evidence of program maturity, not as a chore.
+> Every organization has more risk than it has time to remediate. The question is not whether risk exists; it is whether the organization has a documented, owned, and reviewed posture toward each one. An undocumented risk that materializes into an incident leaves no audit trail of what was known, who knew it, or why nothing was done. CERG treats the risk register as evidence of program maturity, not as a chore.
 
 ---
 
@@ -373,9 +373,9 @@ For exceptions affecting regulated assets:
 
 The following templates shall be used for all exception and acceptance requests. Use the correct form per the routing rule in §7.1. Completed forms are submitted through the centralized risk intake and referenced in the risk register.
 
-**For Security Exceptions** (policy/standard deviation, Governance-tracked): use [`CERG-TMPL-RM-002`](../templates/CERG-TMPL-RM-002_Security_Exception_Request_Form.md) — Security Exception Request Form.
+**For Security Exceptions** (policy/standard deviation, Governance-tracked): use [`CERG-TMPL-RM-002`](../templates/CERG-TMPL-RM-002_Security_Exception_Request_Form.md): Security Exception Request Form.
 
-**For Risk Acceptances** (Business Owner accepts residual risk, per-RMF-001 authority): use [`CERG-TMPL-RM-004`](../templates/CERG-TMPL-RM-004_Risk_Acceptance_Request_Form.md) — Risk Acceptance Request Form.
+**For Risk Acceptances** (Business Owner accepts residual risk, per-RMF-001 authority): use [`CERG-TMPL-RM-004`](../templates/CERG-TMPL-RM-004_Risk_Acceptance_Request_Form.md): Risk Acceptance Request Form.
 
 The Security Exception Request Form (TMPL-RM-002) template is reproduced below for reference. The Risk Acceptance Request Form (TMPL-RM-004) is a separate artifact. [`CERG-TMPL-RM-003`](../templates/CERG-TMPL-RM-003_Risk_Acceptance_Memo_Template.md) may be attached as a lightweight memo, but it does not replace TMPL-RM-004 or RMF-001 §9.7 approval authority.
 
@@ -446,7 +446,7 @@ EXCEPTION REQUEST FORM - EXC-YYYY-NNNN
 
 ## 8. Approval Authority
 
-Risk treatment decisions require documented approval from the authority matching the risk's severity. The canonical approval authority table — including the Business role at every level — is maintained in [CERG-GOV-RMF-001](../governance/CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. The table below summarizes approval authority for convenience; the RMF table is authoritative. Security assesses, recommends, and validates. The business owner owns the consequence.
+Risk treatment decisions require documented approval from the authority matching the risk's severity. The canonical approval authority table, including the Business role at every level, is maintained in [CERG-GOV-RMF-001](../governance/CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. The table below summarizes approval authority for convenience; the RMF table is authoritative. Security assesses, recommends, and validates. The business owner owns the consequence.
 
 | **Risk Rating / Treatment** | **Security Role** | **Business Role** | **Approval** |
 |---|---|---|---|
@@ -460,7 +460,7 @@ Risk treatment decisions require documented approval from the authority matching
 | Any exception affecting [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) ITGC | As above per severity | As above | As above + CFO designee notification or approval where required by SOX governance |
 | Emergency exception (operational necessity) | Risk Pillar Leader or Engineering Pillar Leader may authorize immediately to protect operations | Business Owner notified within 24 hours and required for any continuing residual-risk acceptance | CISO must approve or deny post-hoc within 24 hours. If denied, the action must be reversed or mitigated, and the residual risk is logged to the risk register with the denial rationale. Continuing acceptance follows RMF-001 §9.7. |
 
-Approvers may delegate within their authority but shall document the delegation. The CISO retains final authority for any risk-related decision. Acceptance of residual risk at any tier follows the canonical authority table in [CERG-GOV-RMF-001](../governance/CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. The business owner accepts the business risk — security does not accept business risk. No acceptance expires automatically; every acceptance at every tier requires a fresh approval cycle at expiration.
+Approvers may delegate within their authority but shall document the delegation. The CISO retains final authority for any risk-related decision. Acceptance of residual risk at any tier follows the canonical authority table in [CERG-GOV-RMF-001](../governance/CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. The business owner accepts the business risk; security does not accept business risk. No acceptance expires automatically; every acceptance at every tier requires a fresh approval cycle at expiration.
 
 ---
 
