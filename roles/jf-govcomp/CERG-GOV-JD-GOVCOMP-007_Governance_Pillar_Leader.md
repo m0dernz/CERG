@@ -46,7 +46,17 @@ The Governance Pillar Leader is accountable for the Cyber Governance pillar: the
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the Governance pillar's strategy, delivery, budget, and talent - Own the policy and standards library: authorship, review cycles, version control, and cross-referencing - Govern the compliance portfolio: NERC-CIP, CMMC, SOX ITGC, ISO 27001, and any additional regulatory frameworks in scope - Lead regulator and auditor liaison: exam management, audit response, finding remediation, and evidence production - Govern the risk register and exception process through the Risk Register Owner - Govern the cross-framework evidence library through the Evidence Librarian - Produce the CISO dashboard and board reporting metrics - Hold Low and Informational severity risk-acceptance authority per the Risk Management Framework - Approve standards with CISO endorsement - Develop the Governance leadership bench and manage team health, retention, and growth - Coordinate with Engineering to ensure standards are implementable and with Risk to ensure risk data feeds compliance tracking
+- Own the Governance pillar's strategy, delivery, budget, and talent
+- Own the policy and standards library: authorship, review cycles, version control, and cross-referencing
+- Govern the compliance portfolio: NERC-CIP, CMMC, SOX ITGC, ISO 27001, and any additional regulatory frameworks in scope
+- Lead regulator and auditor liaison: exam management, audit response, finding remediation, and evidence production
+- Govern the risk register and exception process through the Risk Register Owner
+- Govern the cross-framework evidence library through the Evidence Librarian
+- Produce the CISO dashboard and board reporting metrics
+- Hold Low and Informational severity risk-acceptance authority per the Risk Management Framework
+- Approve standards with CISO endorsement
+- Develop the Governance leadership bench and manage team health, retention, and growth
+- Coordinate with Engineering to ensure standards are implementable and with Risk to ensure risk data feeds compliance tracking
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +66,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in cybersecurity governance, compliance, and audit management - Multi-framework regulatory fluency: NERC-CIP, CMMC/NIST 800-171, SOX ITGC, ISO 27001, state/federal regulations as applicable - Policy and standards authorship: ability to write implementable requirements, not aspirational statements - Auditor and regulator relationship management - People leadership: ability to lead a multi-domain governance team - Data analysis and reporting: ability to produce executive-ready metrics from compliance and risk data - Cross-functional collaboration: Governance is the pillar that touches every other function
+- Deep expertise in cybersecurity governance, compliance, and audit management
+- Multi-framework regulatory fluency: NERC-CIP, CMMC/NIST 800-171, SOX ITGC, ISO 27001, state/federal regulations as applicable
+- Policy and standards authorship: ability to write implementable requirements, not aspirational statements
+- Auditor and regulator relationship management
+- People leadership: ability to lead a multi-domain governance team
+- Data analysis and reporting: ability to produce executive-ready metrics from compliance and risk data
+- Cross-functional collaboration: Governance is the pillar that touches every other function
 
 ### 5.2 Technical Skills
 
@@ -94,7 +110,10 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 15+ years in cybersecurity, IT audit, or governance, risk, and compliance (GRC) - 5+ years of people management at increasing scope - Bachelor's degree in a relevant field; advanced degree (JD, MBA, MPA) valued - Relevant certifications: CISA, CISM, CISSP, CRISC, or equivalent
+- 15+ years in cybersecurity, IT audit, or governance, risk, and compliance (GRC)
+- 5+ years of people management at increasing scope
+- Bachelor's degree in a relevant field; advanced degree (JD, MBA, MPA) valued
+- Relevant certifications: CISA, CISM, CISSP, CRISC, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +162,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
