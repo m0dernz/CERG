@@ -126,7 +126,7 @@ The following ten principles constitute the enduring security requirements of th
 
 **Rationale**
 
-You cannot protect what you do not know you own. An incomplete inventory is not a documentation gap, it is an unmanaged attack surface and, for regulated systems, a compliance gap that may constitute a reportable finding independent of any security event.
+You cannot protect what you do not know you own. An incomplete inventory is not a documentation gap; it is an unmanaged attack surface and, for regulated systems, a compliance gap that may constitute a reportable finding independent of any security event.
 
 **References**
 
@@ -146,7 +146,7 @@ You cannot protect what you do not know you own. An incomplete inventory is not 
 
 **Rationale**
 
-Credential-based attacks are the leading initial access vector. Excessive privilege is the primary lateral movement enabler. Together, weak authentication and over-provisioned accounts convert every phishing attempt or credential theft into a potential enterprise-wide breach. In OT environments, over-privileged access to control systems may have no detective controls to catch misuse, prevention is the only effective control layer.
+Credential-based attacks are the leading initial access vector. Excessive privilege is the primary lateral movement enabler. Together, weak authentication and over-provisioned accounts convert every phishing attempt or credential theft into a potential enterprise-wide breach. In OT environments, over-privileged access to control systems may have no detective controls to catch misuse; prevention is the only effective control layer.
 
 **References**
 
@@ -158,14 +158,14 @@ Credential-based attacks are the leading initial access vector. Excessive privil
 
 **Mandate**
 
-- All organizational assets shall be configured to a documented, approved security baseline prior to production deployment and maintained against that baseline throughout their operational life.
+- All organizational assets shall be configured to a documented, approved security baseline before production deployment and maintained against that baseline throughout their operational life.
 - Unnecessary services, protocols, ports, and software components shall be disabled or removed. Default configurations shall be replaced with organization-approved secure configurations.
 - Configuration baselines shall be documented per asset class and maintained as a living artifact by Cyber Engineering.
 - Deviation from an approved baseline requires a documented exception with compensating controls, owner acknowledgment, and a defined remediation timeline. Exceptions shall be tracked in the risk register.
 
 **Rationale**
 
-Default and unrestricted configurations are the attack surface that was never needed. Hardening eliminates exposure that cannot be exploited because it does not exist. In OT environments, unnecessary ports and services are a compliance finding under NERC-CIP CIP-007 R1 independent of whether a vulnerability exists in them, the control obligation is categorical.
+Default and unrestricted configurations are the attack surface that was never needed. Hardening eliminates exposure that cannot be exploited because it does not exist. In OT environments, unnecessary ports and services are a compliance finding under NERC-CIP CIP-007 R1 independent of whether a vulnerability exists in them; the control obligation is categorical.
 
 **References**
 
@@ -184,7 +184,7 @@ Default and unrestricted configurations are the attack surface that was never ne
 
 **Rationale**
 
-Flat networks convert a single compromised endpoint into an enterprise-wide breach. In IT environments, segmentation limits data theft and ransomware propagation. In OT environments, the consequence of inadequate segmentation is not data loss, it is potential manipulation or disruption of physical processes affecting operational reliability. The blast radius is not a technical metric; it is a reliability and safety metric.
+Flat networks convert a single compromised endpoint into an enterprise-wide breach. In IT environments, segmentation limits data theft and ransomware propagation. In OT environments, the consequence of inadequate segmentation is not data loss; it is potential manipulation or disruption of physical processes affecting operational reliability. The blast radius is not a technical metric; it is a reliability and safety metric.
 
 **References**
 
@@ -199,12 +199,12 @@ Flat networks convert a single compromised endpoint into an enterprise-wide brea
 - The organization shall maintain continuous visibility into vulnerabilities affecting in-scope assets through a documented exposure management program operated by Cyber Risk.
 - Vulnerabilities shall be assessed for severity, exploitability, and asset criticality. Findings shall be tracked to remediation or documented risk acceptance within the SLAs published in [`CERG-PRC-VM-001`](../procedures/CERG-PRC-VM-001_Exposure_Management_Procedure.md) §5.2.
 - OT and BES Cyber Systems shall be scanned using approved methods that do not introduce operational risk. Timelines for OT remediation shall account for vendor testing requirements and operational windows, with NERC-CIP deviation processes invoked as required.
-- Vulnerabilities identified during pre-production assessment shall be remediated or formally risk-accepted prior to production deployment per the Risk Acceptance Authority table in [`CERG-GOV-RMF-001`](CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. High and Critical severity findings require documented authorization at the level named in that table before go-live.
+- Vulnerabilities identified during pre-production assessment shall be remediated or formally risk-accepted before production deployment per the Risk Acceptance Authority table in [`CERG-GOV-RMF-001`](CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. High and Critical severity findings require documented authorization at the level named in that table before go-live.
 - The organization shall conduct periodic adversarial validation, including penetration testing, red team operations, and purple-team detection validation where in scope, to validate that controls function under active attack conditions, not only under passive assessment.
 
 **Rationale**
 
-The majority of successful breaches exploit known vulnerabilities for which patches exist. An unmanaged vulnerability is not a theoretical risk, it is a documented entry point. In OT environments, the risk calculus is more complex: patching too quickly without vendor validation can introduce reliability risk; patching too slowly creates security exposure and regulatory non-compliance. Both failure modes require management.
+The majority of successful breaches exploit known vulnerabilities for which patches exist. An unmanaged vulnerability is not a theoretical risk; it is a documented entry point. In OT environments, the risk calculus is more complex: patching too quickly without vendor validation can introduce reliability risk; patching too slowly creates security exposure and regulatory non-compliance. Both failure modes require management.
 
 **References**
 
@@ -236,14 +236,14 @@ Controls that cannot be observed cannot be verified. Privileged and remote acces
 
 **Mandate**
 
-- All changes to in-scope assets, including software, firmware, configuration, and network changes, shall be authorized, documented, and reviewed prior to implementation.
+- All changes to in-scope assets, including software, firmware, configuration, and network changes, shall be authorized, documented, and reviewed before implementation.
 - Configuration baselines shall be compared before and after changes to verify that only intended modifications were made.
 - Unauthorized configuration changes shall be detected through technical controls and treated as security events subject to investigation.
 - Change records shall be retained as audit evidence in accordance with applicable regulatory requirements.
 
 **Rationale**
 
-A hardened system that drifts back to an insecure state provides the same exposure as a system that was never hardened. Configuration drift is the primary mechanism by which effective controls degrade. Unauthorized changes are a primary persistence technique for advanced attackers, an adversary who disables a logging agent or opens a firewall rule has bypassed your controls without exploiting a single CVE. [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) treats unauthorized changes to financial systems as a control failure independent of any security event.
+A hardened system that drifts back to an insecure state provides the same exposure as a system that was never hardened. Configuration drift is the primary mechanism by which effective controls degrade. Unauthorized changes are a primary persistence technique for advanced attackers; an adversary who disables a logging agent or opens a firewall rule has bypassed your controls without exploiting a single CVE. [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) treats unauthorized changes to financial systems as a control failure independent of any security event.
 
 **References**
 
@@ -255,7 +255,7 @@ A hardened system that drifts back to an insecure state provides the same exposu
 
 **Mandate**
 
-- All third-party vendors, contractors, and service providers with access to organizational assets or data shall be assessed for security risk prior to onboarding and on a recurring basis defined in subordinate standards.
+- All third-party vendors, contractors, and service providers with access to organizational assets or data shall be assessed for security risk before onboarding and on a recurring basis defined in subordinate standards.
 - Contractual agreements with third parties shall include security requirements addressing, at minimum: data handling, incident notification, access controls, right-to-audit provisions, and applicable regulatory compliance obligations.
 - Software and technology acquired from third parties shall be assessed for supply chain integrity risk. Vendor-provided code and firmware shall be validated through organization-approved integrity verification methods.
 - Third-party access shall be subject to the same least privilege, MFA, and logging requirements as organizational users. Remote access by vendors to OT and BES Cyber Systems requires explicit authorization and shall be logged and monitored.
@@ -316,7 +316,7 @@ The following table defines accountability for this policy and the principles it
 |Role|Responsibility|
 |---|---|
 |**Chief Information Security Officer (CISO)**|Policy owner. Responsible for the cybersecurity program. Approves policy, standards, and risk acceptances per the canonical authority table in [`CERG-GOV-RMF-001`](CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7. Reports compliance posture and material risks to the Cyber Oversight Group, executive leadership, and the board.|
-|**Cyber Engineering (CERG Pillar)**|Implements security controls through project delivery. Produces asset documentation and configuration baselines. Ensures systems are designed to conform to this policy and subordinate standards prior to production deployment.|
+|**Cyber Engineering (CERG Pillar)**|Implements security controls through project delivery. Produces asset documentation and configuration baselines. Ensures systems are designed to conform to this policy and subordinate standards before production deployment.|
 |**Cyber Risk (CERG Pillar)**|Maintains continuous visibility into organizational exposure. Operates the exposure management, adversarial validation, threat intelligence, and vendor risk programs. Identifies and communicates risk to Engineering, Governance, and leadership.|
 |**Cyber Governance (CERG Pillar)**|Develops and maintains the policy and standards library. Tracks compliance posture across all applicable frameworks. Maintains the risk register and evidence library. Coordinates regulatory examinations and audits. Operates the compliance calendar.|
 |**Business Unit Leaders / Asset Owners**|Accountable for the security posture of systems within their operational scope. Authorize risk treatment decisions. Support Engineering and Risk engagement. Provide operational context for compliance and risk activities.|
@@ -347,7 +347,7 @@ This policy is designed to satisfy the foundational policy and governance requir
 
 ## 7. Exceptions and Risk Acceptance
 
-Exceptions to this policy are recognized as operationally necessary in specific, documented circumstances. An exception does not suspend a principle, it documents that a principle cannot be fully satisfied and defines the compensating controls and management accountability that apply in its place.
+Exceptions to this policy are recognized as operationally necessary in specific, documented circumstances. An exception does not suspend a principle; it documents that a principle cannot be fully satisfied and defines the compensating controls and management accountability that apply in its place.
 
 ### 7.1 Exception Process
 
@@ -449,7 +449,7 @@ The authoritative inventory, IDs, owners, status, and deferred / planned artifac
 
 ### 10.4 Workforce Architecture and Operational Flows
 
-The following documents extend this policy into workforce management and cross-pillar operations. They are additive — they do not amend or supersede the principles in §4.
+The following documents extend this policy into workforce management and cross-pillar operations. They are additive; they do not amend or supersede the principles in §4.
 
 | Document | ID | Owner |
 | --- | --- | --- |
