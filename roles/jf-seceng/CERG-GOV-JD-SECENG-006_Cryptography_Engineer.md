@@ -46,7 +46,15 @@ The Cryptography Engineer owns cryptography and key management: the key manageme
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Design, implement, and maintain the enterprise key management infrastructure (HSM, cloud KMS, secrets vaults) - Govern the certificate authority (CA) hierarchy: internal CA, public CA integrations, certificate lifecycle automation - Define and enforce transport security requirements: TLS versions, cipher suites, certificate validation - Manage secrets rotation for machine identities, API keys, and service accounts - Ensure FIPS 140-2/140-3 compliance for cryptographic modules in regulated environments - Conduct cryptographic assessments of new systems, applications, and vendor products - Support the rotation of exposed secrets during incident response - Contribute to the Cryptography and Key Management Standard and maintain its technical requirements - Advise Engineering and IT teams on cryptographic design decisions
+- Design, implement, and maintain the enterprise key management infrastructure (HSM, cloud KMS, secrets vaults)
+- Govern the certificate authority (CA) hierarchy: internal CA, public CA integrations, certificate lifecycle automation
+- Define and enforce transport security requirements: TLS versions, cipher suites, certificate validation
+- Manage secrets rotation for machine identities, API keys, and service accounts
+- Ensure FIPS 140-2/140-3 compliance for cryptographic modules in regulated environments
+- Conduct cryptographic assessments of new systems, applications, and vendor products
+- Support the rotation of exposed secrets during incident response
+- Contribute to the Cryptography and Key Management Standard and maintain its technical requirements
+- Advise Engineering and IT teams on cryptographic design decisions
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in cryptographic principles: symmetric and asymmetric encryption, hashing, digital signatures, key agreement protocols - PKI architecture and certificate lifecycle management - Key management platforms: HashiCorp Vault, cloud-native KMS, Thales/CipherTrust, Utimaco - Hardware security modules (HSMs) - TLS/PKI tools and protocols: ACME, OCSP, CRL, S/MIME, code signing - FIPS 140-2/140-3 and Common Criteria standards - Post-quantum cryptography awareness (preparing for transition, not yet implementing)
+- Deep expertise in cryptographic principles: symmetric and asymmetric encryption, hashing, digital signatures, key agreement protocols
+- PKI architecture and certificate lifecycle management
+- Key management platforms: HashiCorp Vault, cloud-native KMS, Thales/CipherTrust, Utimaco
+- Hardware security modules (HSMs)
+- TLS/PKI tools and protocols: ACME, OCSP, CRL, S/MIME, code signing
+- FIPS 140-2/140-3 and Common Criteria standards
+- Post-quantum cryptography awareness (preparing for transition, not yet implementing)
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-15+ years in cybersecurity, with 3+ years focused on cryptography or PKI - Bachelor's degree in computer science, mathematics, or a related field - Relevant certifications: CISSP, CISM, vendor-specific HSM/KMS certifications, or equivalent
+- 5-15+ years in cybersecurity, with 3+ years focused on cryptography or PKI
+- Bachelor's degree in computer science, mathematics, or a related field
+- Relevant certifications: CISSP, CISM, vendor-specific HSM/KMS certifications, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +143,7 @@ Competency expectations for this role follow the Engineering pillar behavioral a
 
 ## 10. Success Profile
 
-A Cryptography Engineer is successful when the organization's cryptographic posture is correct by design and sustainable over time. Key indicators: all cryptographic keys are managed through a centralized key management system with full lifecycle tracking; certificate expiry is never an emergency; TLS configurations across the estate score A+ on every assessment; cryptographic algorithms and key lengths are consistent with current best practice. The engineer makes crypto "boring" — it works correctly, automatically, and nobody has to think about it.
+A Cryptography Engineer is successful when the organization's cryptographic posture is correct by design and sustainable over time. Key indicators: all cryptographic keys are managed through a centralized key management system with full lifecycle tracking; certificate expiry is never an emergency; TLS configurations across the estate score A+ on every assessment; cryptographic algorithms and key lengths are consistent with current best practice. The engineer makes crypto "boring": it works correctly, automatically, and nobody has to think about it.
 
 ## 11. Career Path
 
@@ -143,7 +159,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
