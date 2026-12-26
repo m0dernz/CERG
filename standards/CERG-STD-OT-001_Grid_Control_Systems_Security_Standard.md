@@ -77,7 +77,7 @@ The three CERG pillars operate in grid and control system environments with the 
 
 > **The Operational Priority Rule**
 >
-> In OT environments, the CERG model adjusts its default risk posture: availability of grid and control system operations takes precedence over confidentiality. This does not mean confidentiality and integrity controls are skipped, it means that when a control action or remediation activity would create operational risk, it is planned, coordinated, and executed during an approved maintenance window or with appropriate operational safeguards. Security events are never resolved by actions that could themselves cause a grid disturbance.
+> In OT environments, the CERG model adjusts its default risk posture: availability of grid and control system operations takes precedence over confidentiality. This does not mean confidentiality and integrity controls are skipped; it means that when a control action or remediation activity would create operational risk, it is planned, coordinated, and executed during an approved maintenance window or with appropriate operational safeguards. Security events are never resolved by actions that could themselves cause a grid disturbance.
 
 ---
 
