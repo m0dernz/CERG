@@ -4,7 +4,7 @@
 
 > Designed for Adaptive [NIST CSF 2.0](https://www.nist.gov/cyberframework) maturity. Applicable to IT and OT environments. Calibrated for [CMMC](https://dodcio.defense.gov/CMMC/), NERC-CIP, and [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204).
 > 
-> _Examples in this document reference a large enterprise at the upper bound of what CERG is designed to support — the framework is scaled to fit organizations from 5 people to large regulated entities. Readers should scale down to their environment. Sector-specific illustrative profiles are available in [`/examples/`](../examples/). See also [`CERG-GOV-VAR-001`](CERG-GOV-VAR-001_Organization_Adaptation_Profile.md) for mechanical adaptation._
+> _Examples in this document reference a large enterprise at the upper bound of what CERG is designed to support; the framework is scaled to fit organizations from 5 people to large regulated entities. Readers should scale down to their environment. Sector-specific illustrative profiles are available in [`/examples/`](../examples/). See also [`CERG-GOV-VAR-001`](CERG-GOV-VAR-001_Organization_Adaptation_Profile.md) for mechanical adaptation._
 
 ---
 
@@ -81,7 +81,7 @@ CERG operates as one of three functional groups within the Cybersecurity departm
 |**Incident Response**|SOC / detection · Threat hunting · IR planning & execution|
 |**CISO**|Strategy & vision · Executive & board reporting · Budget & resource authority|
 
-> **CERG Scope Note:** This framework focuses on the CERG pillars. Security Awareness and Incident Response are adjacent, equally critical functions with distinct operating models. CERG coordinates closely with both, Engineering embeds security requirements that IR and Awareness depend on; Risk produces threat intelligence that feeds both; Governance sets the standards all three operate under.
+> **CERG Scope Note:** This framework focuses on the CERG pillars. Security Awareness and Incident Response are adjacent, equally critical functions with distinct operating models. CERG coordinates closely with both: Engineering embeds security requirements that IR and Awareness depend on; Risk produces threat intelligence that feeds both; Governance sets the standards all three operate under.
 
 ### 2.2 The Three Pillars at a Glance
 
@@ -216,7 +216,7 @@ Engineers do not own the systems they help build. Their role is to ensure that s
 - **Project intake and early engagement**: review of business requirements, solution architecture documents, and procurement specifications
 - **Security architecture consultation**: participating in design reviews, advising on control selection aligned to [NIST 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) and organizational standards
 - **Pre-production security review**: working with the Risk team to understand vulnerability scan findings and driving remediation with project teams before go-live
-- **Risk treatment support**: assisting project teams in drafting risk acceptance documentation and treatment plans when a vulnerability cannot be remediated prior to launch
+- **Risk treatment support**: assisting project teams in drafting risk acceptance documentation and treatment plans when a vulnerability cannot be remediated before launch
 - **OT/IT convergence advisory**: guiding teams through the security implications of connecting or modernizing operational technology environments
 - **Production handoff**: ensuring Governance and Risk have the configuration baseline, asset documentation, and control evidence needed to assume post-production oversight
 
@@ -258,7 +258,7 @@ Engineering operates on a lightweight internal consulting model. The goal is to 
 
 ### 5.1 Mission
 
-The Cyber Risk team is responsible for understanding the organization's threat landscape and exposure at all times. Risk does not wait for problems to surface, it hunts for them. Through continuous exposure management, adversarial validation, vendor risk assessment, and threat intelligence, Risk produces the clearest possible picture of what is threatening the organization and how severe those threats are.
+The Cyber Risk team is responsible for understanding the organization's threat landscape and exposure at all times. Risk does not wait for problems to surface; it hunts for them. Through continuous exposure management, adversarial validation, vendor risk assessment, and threat intelligence, Risk produces the clearest possible picture of what is threatening the organization and how severe those threats are.
 
 Risk serves both a pre-production function (finding issues before systems go live) and a post-production function (tracking drift, emerging CVEs, and changes in the threat environment after systems are in operation).
 
@@ -268,7 +268,7 @@ Risk serves both a pre-production function (finding issues before systems go liv
 - **Adversarial Validation**: authorized testing of controls under adversary-like conditions, including penetration testing, red-team operations, purple-team detection validation, cloud attack simulation, and OT-safe assessment where in scope; findings fed back to Engineering and Governance
 - **Threat Intelligence**: monitoring of threat actor activity, emerging CVEs, and sector-specific intelligence (including ICS/SCADA threats for OT environments); distribution of actionable intelligence to Engineering, IR, and Governance
 - **Vendor and Third-Party Risk**: security review of vendor contracts, SaaS solutions, and third-party integrations; contract redline support for security requirements
-- **Pre-Production Assessment**: vulnerability scanning and risk analysis of systems prior to go-live; classification of findings by severity; coordination with Engineering on remediation
+- **Pre-Production Assessment**: vulnerability scanning and risk analysis of systems before go-live; classification of findings by severity; coordination with Engineering on remediation
 - **Risk Treatment and Acceptance**: for findings that cannot be immediately remediated, Risk co-develops treatment plans with Engineering and provides analysis to support leadership sign-off decisions
 
 ### 5.3 Pre-Production vs. Post-Production Risk
@@ -372,9 +372,9 @@ Governance assures the evidence library rather than performing every collection 
 
 ### 7.1 What Adaptive Means
 
-The NIST Cybersecurity Framework defines four tiers of organizational maturity: Partial, Informed, Repeatable, and Adaptive. Most organizations operating a mature security program reach Repeatable, processes are defined, practiced, and reviewed. Adaptive goes further.
+The NIST Cybersecurity Framework defines four tiers of organizational maturity: Partial, Informed, Repeatable, and Adaptive. Most organizations operating a mature security program reach Repeatable: processes are defined, practiced, and reviewed. Adaptive goes further.
 
-At the Adaptive tier, an organization does not just respond to the threat environment, it anticipates it. Risk management is integrated into the fabric of business decision-making. Cybersecurity considerations are part of every significant investment, acquisition, and operational change. The security function continuously learns from internal events and external intelligence, and updates its practices accordingly.
+At the Adaptive tier, an organization does not just respond to the threat environment; it anticipates it. Risk management is integrated into the fabric of business decision-making. Cybersecurity considerations are part of every significant investment, acquisition, and operational change. The security function continuously learns from internal events and external intelligence, and updates its practices accordingly.
 
 |CSF Tier|What It Looks Like in Practice|
 |---|---|
@@ -462,7 +462,7 @@ Most organizations with OT environments today maintain a degree of air-gap separ
 - Jump servers or data diodes controlling any permitted data flows
 - Physical controls limiting access to OT environments
 
-CERG is designed to operate in this context. The air-gap is a security control, Governance documents it, Risk validates it, and Engineering designs to preserve it while enabling the operational visibility the business needs.
+CERG is designed to operate in this context. The air-gap is a security control. Governance documents it, Risk validates it, and Engineering designs to preserve it while enabling the operational visibility the business needs.
 
 ### 9.2 The Modernization Pressure
 
