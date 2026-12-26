@@ -53,7 +53,7 @@ This standard applies to:
 
 ### 1.2 The [CMMC](https://dodcio.defense.gov/CMMC/) / DFARS Reality
 
-CUI obligations are contractual. Failure to meet them is not solely a security finding, it is a contract-compliance issue that can affect eligibility for award, payment, or continued performance. The DoD's [CMMC](https://dodcio.defense.gov/CMMC/) program operationalizes 800-171 compliance with third-party certification (C3PAO) at Level 2 for most contracts handling CUI. SPRS scoring is reported and visible to contracting officers.
+CUI obligations are contractual. Failure to meet them is not solely a security finding; it is a contract-compliance issue that can affect eligibility for award, payment, or continued performance. The DoD's [CMMC](https://dodcio.defense.gov/CMMC/) program operationalizes 800-171 compliance with third-party certification (C3PAO) at Level 2 for most contracts handling CUI. SPRS scoring is reported and visible to contracting officers.
 
 > **One Spreadsheet Away From a Finding**
 >
@@ -77,7 +77,7 @@ The three CERG pillars operate in CUI environments with the same structure as el
 
 > **The Evidence-as-Byproduct Rule for CUI**
 >
-> [CMMC](https://dodcio.defense.gov/CMMC/) assessors do not score intentions, they score implementation evidence. The CERG model treats SSP and POA&M maintenance as continuous, byproduct work of Engineering and Risk activities, not as a one-time pre-assessment scramble. If the only time the SSP is touched is in the 90 days before a C3PAO visit, the program is not yet operating at the maturity the regulation expects.
+> [CMMC](https://dodcio.defense.gov/CMMC/) assessors do not score intentions; they score implementation evidence. The CERG model treats SSP and POA&M maintenance as continuous, byproduct work of Engineering and Risk activities, not as a one-time pre-assessment scramble. If the only time the SSP is touched is in the 90 days before a C3PAO visit, the program is not yet operating at the maturity the regulation expects.
 
 ---
 
