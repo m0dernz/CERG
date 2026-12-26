@@ -201,7 +201,7 @@ Each predictive indicator requires correlation across multiple data sources. The
 | **PL-006** (Unpatched Vulns with Known Exploit) | CISA KEV feed + vulnerability scanner API → daily intersection (KEV ∩ open vulns) | Full (API-driven) | Weekly CISA KEV check + manual scanner query |
 | **PL-007** (Privileged Account Anomaly Rate) | PAM/UEBA tool API → weekly anomaly % calculation | Full (API-driven) | Monthly PAM report export + manual percentage |
 
-> **MVP Pipeline Priority.** Implement PL-006 (CISA KEV intersection) first — it has the highest automation potential and the clearest operational value. PL-001 and PL-004 follow. PL-003 and PL-005 can remain partially manual until maturity warrants automation investment.
+> **MVP Pipeline Priority.** Implement PL-006 (CISA KEV intersection) first: it has the highest automation potential and the clearest operational value. PL-001 and PL-004 follow. PL-003 and PL-005 can remain partially manual until maturity warrants automation investment.
 
 ### 3.8 Knowledge Management Metrics (Owner: Governance Pillar Leader)
 
@@ -306,7 +306,7 @@ The dashboard is published from the metrics platform; the ASCII above is the lay
 
 ## 6. Quarterly Cyber Oversight Group Brief Template
 
-The Cyber Oversight Group is whoever the CISO reports to, depending on org structure, it is IT and OU leadership, executive leadership, or the board itself. The brief is identical in structure regardless of audience; depth is calibrated by audience.
+The Cyber Oversight Group is whoever the CISO reports to. Depending on org structure, that is IT and OU leadership, executive leadership, or the board itself. The brief is identical in structure regardless of audience; depth is calibrated by audience.
 
 ```
 QUARTERLY CYBER OVERSIGHT GROUP BRIEF - Q<n> <YYYY>
@@ -413,7 +413,7 @@ The following metrics are commonly reported but are easily gamed, misinterpreted
 
 ### 8.2 Program Quality Metrics
 
-These metrics measure whether the CERG program itself is healthy — not whether individual controls are operating.
+These metrics measure whether the CERG program itself is healthy; not whether individual controls are operating.
 
 | Metric | What It Measures | Target |
 |--------|-----------------|--------|
