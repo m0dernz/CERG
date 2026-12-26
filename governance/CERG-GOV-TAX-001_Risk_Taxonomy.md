@@ -27,7 +27,7 @@
 
 **Risk prevented:** Shadow IT and unmanaged attack surface. Assets you don't know exist can't be patched, monitored, or protected. Attackers routinely compromise forgotten systems, decommissioned servers, unregistered OT devices, contractor-managed endpoints, because they appear on no one's radar.
 
-**Nuance vs. similar controls:** The OT dimension is distinct from IT: an unregistered BES Cyber System isn't just an unpatched box, it's a potential NERC-CIP CIP-002 violation that could affect grid reliability and trigger enforcement. The risk isn't just exploitation; it's an invisible compliance gap and an unreported reliability asset.
+**Nuance vs. similar controls:** The OT dimension is distinct from IT: an unregistered BES Cyber System isn't just an unpatched box; it's a potential NERC-CIP CIP-002 violation that could affect grid reliability and trigger enforcement. The risk isn't just exploitation; it's an invisible compliance gap and an unreported reliability asset.
 
 ---
 
@@ -37,7 +37,7 @@
 
 **Risk prevented:** Undetected intrusion and dwell time. Vulnerability scans find known weaknesses at a point in time. Continuous monitoring catches active adversary behavior, lateral movement, credential misuse, anomalous data flows, that scans never see. The longer dwell time, the greater the blast radius.
 
-**Nuance vs. similar controls:** In OT environments, a missed intrusion isn't just a data breach, it's potential manipulation of physical processes. A compromised SCADA workstation detected at 30 days dwell looks entirely different from one detected at 6 months. The monitoring gap directly determines whether an incident stays contained or becomes an operational emergency.
+**Nuance vs. similar controls:** In OT environments, a missed intrusion isn't just a data breach; it's potential manipulation of physical processes. A compromised SCADA workstation detected at 30 days dwell looks entirely different from one detected at 6 months. The monitoring gap directly determines whether an incident stays contained or becomes an operational emergency.
 
 ---
 
@@ -59,7 +59,7 @@
 
 **Risk prevented:** Over-privileged accounts as a force multiplier for attackers. When a compromised account has access to everything, attackers move laterally without needing to escalate. Least privilege limits the blast radius, an attacker operating within one account's permissions can only reach what that account can reach.
 
-**Nuance vs. similar controls:** Least privilege is architectural risk reduction, not detective. It doesn't stop the initial compromise, it limits what an attacker can do afterward. The absence of least privilege transforms every phishing success into a potential enterprise-wide breach. In OT environments, over-privileged accounts can reach control systems that have no detective controls to catch misuse.
+**Nuance vs. similar controls:** Least privilege is architectural risk reduction, not detective. It doesn't stop the initial compromise; it limits what an attacker can do afterward. The absence of least privilege transforms every phishing success into a potential enterprise-wide breach. In OT environments, over-privileged accounts can reach control systems that have no detective controls to catch misuse.
 
 ---
 
@@ -89,7 +89,7 @@
 
 **Risk prevented:** Undetectable abuse of elevated permissions and remote sessions. Privileged access, local admin, domain admin, root, OT engineer credentials, is the primary target for attackers post-compromise. Without logging and session controls, privileged misuse (insider or external) is invisible and unattributable.
 
-**Nuance vs. similar controls:** This control addresses accountability and forensics, not prevention. Least privilege reduces what privileged accounts can reach; logging makes their actions visible afterward. The risk is not just breach, it's breach without attribution, which makes incident response impossible and regulatory reporting inaccurate. CIP-005 R2 treats unlogged remote access to BES systems as a reportable violation regardless of whether misuse occurred.
+**Nuance vs. similar controls:** This control addresses accountability and forensics, not prevention. Least privilege reduces what privileged accounts can reach; logging makes their actions visible afterward. The risk is not just breach; it's breach without attribution, which makes incident response impossible and regulatory reporting inaccurate. CIP-005 R2 treats unlogged remote access to BES systems as a reportable violation regardless of whether misuse occurred.
 
 ---
 
@@ -101,7 +101,7 @@
 
 **Risk prevented:** Unnecessary services and default configurations as entry points. Default credentials, open ports serving unused protocols, and unneeded services are free entry points for attackers. System hardening eliminates the attack surface that was never needed in the first place.
 
-**Nuance vs. similar controls:** Hardening is permanent risk reduction through design, distinct from patching (which addresses known vulnerabilities in needed software). An unneeded service running an unpatched protocol is doubly exposed, it wouldn't be exploitable at all if the service were disabled. In OT environments, CIP-007 R1 makes unnecessary ports and services a compliance finding independent of whether any vulnerability exists in them.
+**Nuance vs. similar controls:** Hardening is permanent risk reduction through design, distinct from patching (which addresses known vulnerabilities in needed software). An unneeded service running an unpatched protocol is doubly exposed; it wouldn't be exploitable at all if the service were disabled. In OT environments, CIP-007 R1 makes unnecessary ports and services a compliance finding independent of whether any vulnerability exists in them.
 
 ---
 
@@ -131,7 +131,7 @@
 
 **Risk prevented:** Data interception, exfiltration, and regulatory exposure for unprotected sensitive data. Unencrypted data in transit is readable by anyone on the network path. Unencrypted data at rest is readable by anyone with storage access. For CUI and BCSI, unencrypted data is a compliance violation independent of whether it was accessed.
 
-**Nuance vs. similar controls:** Encryption is a last-resort control, it assumes the perimeter has already failed and the data has been accessed. Its value is that even with access, the data is useless without the key. The OT-specific nuance: CIP-011 applies to BES Cyber System Information, not to operational data flows, protecting the documentation and configuration of grid systems, not the operational telemetry itself.
+**Nuance vs. similar controls:** Encryption is a last-resort control; it assumes the perimeter has already failed and the data has been accessed. Its value is that even with access, the data is useless without the key. The OT-specific nuance: CIP-011 applies to BES Cyber System Information, not to operational data flows, protecting the documentation and configuration of grid systems, not the operational telemetry itself.
 
 ---
 
@@ -177,7 +177,7 @@
 
 **Risk prevented:** Inconsistent security decisions and unenforceable standards without written policy. Without documented policy, security decisions are made ad hoc, varying by person, by team, and by pressure. You cannot hold anyone accountable to a standard that was never written down, and regulators will cite the absence of policy as a standalone finding.
 
-**Nuance vs. similar controls:** Policy risk is distinct from technical control risk. A technically hardened system with no supporting policy has no mechanism for ensuring that hardening is maintained, that exceptions are managed, or that new systems are hardened to the same standard. Policy failure doesn't cause a breach directly, it causes the conditions under which breaches happen systematically rather than occasionally.
+**Nuance vs. similar controls:** Policy risk is distinct from technical control risk. A technically hardened system with no supporting policy has no mechanism for ensuring that hardening is maintained, that exceptions are managed, or that new systems are hardened to the same standard. Policy failure doesn't cause a breach directly; it causes the conditions under which breaches happen systematically rather than occasionally.
 
 ---
 
@@ -207,7 +207,7 @@
 
 **Risk prevented:** Inability to demonstrate control effectiveness, triggering regulatory findings and enforcement. A control that cannot be evidenced is treated as a control that does not exist by regulators and auditors. Evidence loss or gaps, whether from poor retention practices or from failure to collect in the first place, can convert a security success into a compliance failure.
 
-**Nuance vs. similar controls:** Evidence risk is bureaucratic, not technical. You can have a fully functioning security program that fails an audit because no one collected the records proving it functioned. The distinct failure mode: a pre-audit scramble to reconstruct evidence often produces incomplete or inconsistent records that create more questions than they answer. NERC-CIP evidence retention is explicitly tiered by standard and requirement, loss of required evidence is itself a potential violation.
+**Nuance vs. similar controls:** Evidence risk is bureaucratic, not technical. You can have a fully functioning security program that fails an audit because no one collected the records proving it functioned. The distinct failure mode: a pre-audit scramble to reconstruct evidence often produces incomplete or inconsistent records that create more questions than they answer. NERC-CIP evidence retention is explicitly tiered by standard and requirement; loss of required evidence is itself a potential violation.
 
 ---
 
@@ -217,7 +217,7 @@
 
 **Risk prevented:** Missed regulatory deadlines and last-minute compliance failures under time pressure. Compliance obligations have hard deadlines, annual NERC-CIP evidence reviews, C3PAO assessment cycles, [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) ITGC audit milestones. Organizations that don't track these systematically miss them, producing findings that would have been preventable with basic operational discipline.
 
-**Nuance vs. similar controls:** The calendar is a meta-control, it doesn't prevent any specific attack, but its absence causes compliance failures across every framework simultaneously. A missed [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) ITGC audit milestone is a different risk than a missed annual NERC-CIP vulnerability assessment: one creates financial-control audit exposure, the other can produce an enforcement notice. The calendar ensures the right activity reaches the right people with sufficient lead time to actually happen.
+**Nuance vs. similar controls:** The calendar is a meta-control; it doesn't prevent any specific attack, but its absence causes compliance failures across every framework simultaneously. A missed [SOX](https://www.govinfo.gov/app/details/PLAW-107publ204) ITGC audit milestone is a different risk than a missed annual NERC-CIP vulnerability assessment: one creates financial-control audit exposure, the other can produce an enforcement notice. The calendar ensures the right activity reaches the right people with sufficient lead time to actually happen.
 
 ---
 
@@ -227,7 +227,7 @@
 
 **Risk prevented:** Chaotic, slow, or incorrect response that amplifies breach impact. Untested incident response plans fail under the stress of an actual incident, people don't know their roles, communications break down, regulatory notification timelines are missed. The incident itself may be unavoidable; poor response execution is not.
 
-**Nuance vs. similar controls:** IR planning and IR execution are different risks. An untested plan is a documented assumption, it may be entirely wrong about how an incident actually unfolds. CIP-008 makes the gap concrete: a utility that experiences a reportable cybersecurity incident without a tested, compliant IR plan faces both the incident impact and an enforcement action for the plan failure. The NERC regulatory notification clock starts running whether or not the utility is ready.
+**Nuance vs. similar controls:** IR planning and IR execution are different risks. An untested plan is a documented assumption; it may be entirely wrong about how an incident actually unfolds. CIP-008 makes the gap concrete: a utility that experiences a reportable cybersecurity incident without a tested, compliant IR plan faces both the incident impact and an enforcement action for the plan failure. The NERC regulatory notification clock starts running whether or not the utility is ready.
 
 ---
 
@@ -237,7 +237,7 @@
 
 **Risk prevented:** Extended outages and repeated incidents from failure to restore and learn. Recovery capability determines how long an organization remains impaired after a significant event. For BES environments, extended recovery directly translates to grid reliability risk. Absent lessons learned, the same vulnerability or process failure recurs.
 
-**Nuance vs. similar controls:** Recovery risk is often treated as identical to IR risk, but they address different phases. IR is about containing and investigating; recovery is about restoring operations safely. CIP-009 is notably prescriptive about testing cadence specifically because restoration of a BES Cyber System that fails introduces its own reliability risk. The lesson-learned function is what converts a security incident into a permanent improvement, its absence means incidents are events rather than inputs.
+**Nuance vs. similar controls:** Recovery risk is often treated as identical to IR risk, but they address different phases. IR is about containing and investigating; recovery is about restoring operations safely. CIP-009 is notably prescriptive about testing cadence specifically because restoration of a BES Cyber System that fails introduces its own reliability risk. The lesson-learned function is what converts a security incident into a permanent improvement; its absence means incidents are events rather than inputs.
 
 ---
 

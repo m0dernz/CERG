@@ -46,7 +46,12 @@ The Executive Sponsor is the business voice in the cybersecurity program. They a
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Concur on Critical risk acceptance decisions, providing the independent business view required by the Risk Management Framework - Serve on the Cyber Oversight Group as the business representative - Endorse the Cybersecurity Policy on behalf of the business - Escalate business concerns about cybersecurity controls, friction, or risk posture to the CISO - Ensure that cybersecurity risk decisions account for operational, financial, and strategic business impact - Advocate for cybersecurity investment with business-unit peers
+- Concur on Critical risk acceptance decisions, providing the independent business view required by the Risk Management Framework
+- Serve on the Cyber Oversight Group as the business representative
+- Endorse the Cybersecurity Policy on behalf of the business
+- Escalate business concerns about cybersecurity controls, friction, or risk posture to the CISO
+- Ensure that cybersecurity risk decisions account for operational, financial, and strategic business impact
+- Advocate for cybersecurity investment with business-unit peers
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +61,10 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 Â
 
 ### 5.1 Domain Expertise
 
-- Deep understanding of the organization's business model, operations, and risk tolerance - Senior leadership credibility within the organization - Ability to evaluate risk in business terms: revenue impact, operational disruption, regulatory exposure, reputational harm - No cybersecurity expertise required; this is a business role, not a technical one
+- Deep understanding of the organization's business model, operations, and risk tolerance
+- Senior leadership credibility within the organization
+- Ability to evaluate risk in business terms: revenue impact, operational disruption, regulatory exposure, reputational harm
+- No cybersecurity expertise required; this is a business role, not a technical one
 
 ### 5.2 Technical Skills
 
@@ -94,7 +102,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- Senior business or operational leader (VP, SVP, or equivalent) - Accountable for business outcomes that depend on the systems and data CERG protects - Appointed by the CEO or COO in consultation with the CISO
+- Senior business or operational leader (VP, SVP, or equivalent)
+- Accountable for business outcomes that depend on the systems and data CERG protects
+- Appointed by the CEO or COO in consultation with the CISO
 
 ### 7.2 Certifications
 

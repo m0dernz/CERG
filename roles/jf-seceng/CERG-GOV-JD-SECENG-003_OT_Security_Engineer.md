@@ -46,7 +46,15 @@ The OT Security Engineer owns operational technology security engineering for in
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Design and maintain the OT security reference architecture, including the ESP, IT/OT boundary controls, and OT network segmentation - Develop and maintain BES Cyber System security baselines aligned to NERC-CIP requirements - Conduct OT-safe asset discovery and ensure OT assets are accurately represented in the asset inventory - Govern transient cyber asset control: laptops, media, and devices connecting to OT environments - Partner with OT operations and engineering teams to embed security controls without disrupting operational reliability - Support NERC-CIP compliance activities: CIP-005 (electronic security perimeter), CIP-007 (systems security management), CIP-010 (configuration management and vulnerability assessments) - Review OT projects through the architecture review process, providing OT-specific threat and control analysis - Contribute to the Grid Control Systems Security Standard and maintain its technical requirements - Support OT incident response: containment within the ESP, forensics without disrupting operations, evidence preservation for regulatory reporting
+- Design and maintain the OT security reference architecture, including the ESP, IT/OT boundary controls, and OT network segmentation
+- Develop and maintain BES Cyber System security baselines aligned to NERC-CIP requirements
+- Conduct OT-safe asset discovery and ensure OT assets are accurately represented in the asset inventory
+- Govern transient cyber asset control: laptops, media, and devices connecting to OT environments
+- Partner with OT operations and engineering teams to embed security controls without disrupting operational reliability
+- Support NERC-CIP compliance activities: CIP-005 (electronic security perimeter), CIP-007 (systems security management), CIP-010 (configuration management and vulnerability assessments)
+- Review OT projects through the architecture review process, providing OT-specific threat and control analysis
+- Contribute to the Grid Control Systems Security Standard and maintain its technical requirements
+- Support OT incident response: containment within the ESP, forensics without disrupting operations, evidence preservation for regulatory reporting
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in OT/ICS environments: SCADA, DCS, PLC, RTU, EMS, historian systems - OT network protocols: Modbus, DNP3, IEC 61850, OPC, ICCP - NERC-CIP standards, particularly CIP-002 through CIP-011 - IT/OT convergence architecture: firewalls, data diodes, unidirectional gateways, DMZ design - OT-safe vulnerability assessment techniques - Understanding of OT operational constraints: safety systems, real-time requirements, change management windows, vendor support limitations - Ability to communicate with both cybersecurity teams and OT operators/engineers in their respective languages
+- Deep expertise in OT/ICS environments: SCADA, DCS, PLC, RTU, EMS, historian systems
+- OT network protocols: Modbus, DNP3, IEC 61850, OPC, ICCP
+- NERC-CIP standards, particularly CIP-002 through CIP-011
+- IT/OT convergence architecture: firewalls, data diodes, unidirectional gateways, DMZ design
+- OT-safe vulnerability assessment techniques
+- Understanding of OT operational constraints: safety systems, real-time requirements, change management windows, vendor support limitations
+- Ability to communicate with both cybersecurity teams and OT operators/engineers in their respective languages
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,10 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-15+ years in OT/ICS environments, with 3+ years of cybersecurity focus - Bachelor's degree in engineering, computer science, or equivalent experience in OT environments - Relevant certifications: GICSP, GRID, CISSP, or equivalent - Experience with NERC-CIP regulated environments strongly preferred
+- 5-15+ years in OT/ICS environments, with 3+ years of cybersecurity focus
+- Bachelor's degree in engineering, computer science, or equivalent experience in OT environments
+- Relevant certifications: GICSP, GRID, CISSP, or equivalent
+- Experience with NERC-CIP regulated environments strongly preferred
 
 ### 7.2 Certifications
 
@@ -143,7 +160,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

@@ -46,7 +46,14 @@ The Policy & Standards Manager owns the CERG document library: the policies, sta
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the document library: version control, document IDs, naming convention compliance, and the single-source-of-truth principle - Govern document review cycles: ensure no document exceeds its review interval without a documented reason and a rescheduled review - Maintain the Document Catalog: register new artifacts, update statuses, and retire obsolete documents - Own the Organization Adaptation Profile (token/variable scheme) and the Implementation and Adaptation Guide - Coordinate cross-pillar QA reviews when a standard or procedure is updated to ensure cross-reference integrity - Manage the policy exception workflow: track approved exceptions to policies and standards, ensure they have expiration dates, and flag expired exceptions for review - Support Security Awareness with policy and procedure content for training materials - Manage the Policy & Standards team in large organizations; operate as an individual contributor in small ones
+- Own the document library: version control, document IDs, naming convention compliance, and the single-source-of-truth principle
+- Govern document review cycles: ensure no document exceeds its review interval without a documented reason and a rescheduled review
+- Maintain the Document Catalog: register new artifacts, update statuses, and retire obsolete documents
+- Own the Organization Adaptation Profile (token/variable scheme) and the Implementation and Adaptation Guide
+- Coordinate cross-pillar QA reviews when a standard or procedure is updated to ensure cross-reference integrity
+- Manage the policy exception workflow: track approved exceptions to policies and standards, ensure they have expiration dates, and flag expired exceptions for review
+- Support Security Awareness with policy and procedure content for training materials
+- Manage the Policy & Standards team in large organizations; operate as an individual contributor in small ones
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +63,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Document management and version control (Git-based workflows preferred) - Policy and standards authorship: ability to write clear, implementable requirements - Quality assurance: ability to review a standard for consistency, completeness, and cross-reference integrity - Project management: ability to coordinate multi-author document updates across review cycles - Understanding of the CERG naming convention, document types, and status lifecycle - Attention to detail: a broken cross-reference in the catalog is a governance failure
+- Document management and version control (Git-based workflows preferred)
+- Policy and standards authorship: ability to write clear, implementable requirements
+- Quality assurance: ability to review a standard for consistency, completeness, and cross-reference integrity
+- Project management: ability to coordinate multi-author document updates across review cycles
+- Understanding of the CERG naming convention, document types, and status lifecycle
+- Attention to detail: a broken cross-reference in the catalog is a governance failure
 
 ### 5.2 Technical Skills
 
@@ -94,7 +106,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-12+ years in cybersecurity governance, policy management, technical writing, or related field - Bachelor's degree or equivalent experience - Relevant certifications: CISSP, CISA, CISM, or equivalent
+- 5-12+ years in cybersecurity governance, policy management, technical writing, or related field
+- Bachelor's degree or equivalent experience
+- Relevant certifications: CISSP, CISA, CISM, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +141,7 @@ Competency expectations for this role follow the Governance pillar behavioral an
 
 ## 10. Success Profile
 
-A Policy & Standards Manager is successful when CERG policies and standards are actually followed, not just filed. Key indicators: policy exceptions are rare and documented; standards are referenced in architecture reviews, risk assessments, and compliance testing by name; the policy library is current — no document is past its review date by more than 30 days; feedback from standards users results in documented improvements. The manager ensures that every CERG document is findable, readable, and usable by the person who needs it.
+A Policy & Standards Manager is successful when CERG policies and standards are actually followed, not just filed. Key indicators: policy exceptions are rare and documented; standards are referenced in architecture reviews, risk assessments, and compliance testing by name; the policy library is current: no document is past its review date by more than 30 days; feedback from standards users results in documented improvements. The manager ensures that every CERG document is findable, readable, and usable by the person who needs it.
 
 ## 11. Career Path
 
@@ -143,7 +157,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

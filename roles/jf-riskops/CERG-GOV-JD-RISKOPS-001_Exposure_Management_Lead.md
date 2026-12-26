@@ -46,7 +46,15 @@ The Exposure Management Lead operates the Exposure Management Procedure. They ow
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Operate and maintain exposure observation sources across IT, cloud, and OT environments, including vulnerability scanners, CSPM, SSPM, SCA, and OT passive monitoring - Define and enforce triage criteria: validation state, reachability, exploitability, asset criticality, and exposure classification - Own remediation SLAs and track compliance, escalating overdue findings per the defined process - Report exposure posture metrics: open findings by severity and age, SLA compliance, mean time to remediate, coverage gaps - Coordinate with IT, OT, and Engineering teams to drive remediation - Manage scanner-artifact triage and tuning to maintain signal quality - Govern OT-safe scanning procedures, ensuring scan techniques do not introduce operational risk - Contribute to exposure management tooling selection, configuration, and optimization - Support incident response with vulnerability and exposure context for compromised systems
+- Operate and maintain exposure observation sources across IT, cloud, and OT environments, including vulnerability scanners, CSPM, SSPM, SCA, and OT passive monitoring
+- Define and enforce triage criteria: validation state, reachability, exploitability, asset criticality, and exposure classification
+- Own remediation SLAs and track compliance, escalating overdue findings per the defined process
+- Report exposure posture metrics: open findings by severity and age, SLA compliance, mean time to remediate, coverage gaps
+- Coordinate with IT, OT, and Engineering teams to drive remediation
+- Manage scanner-artifact triage and tuning to maintain signal quality
+- Govern OT-safe scanning procedures, ensuring scan techniques do not introduce operational risk
+- Contribute to exposure management tooling selection, configuration, and optimization
+- Support incident response with vulnerability and exposure context for compromised systems
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in exposure management platforms: Tenable, Qualys, Rapid7, CrowdStrike Spotlight, or equivalent - Vulnerability scoring and prioritization: CVSS, EPSS, CISA KEV, asset-contextual risk scoring - Understanding of remediation workflows and the operational constraints on patching - OT/ICS exposure management awareness (if the organization has OT) - Data analysis and reporting: ability to produce actionable metrics from scan data - Scripting and automation: Python, PowerShell, or equivalent
+- Deep expertise in exposure management platforms: Tenable, Qualys, Rapid7, CrowdStrike Spotlight, or equivalent
+- Vulnerability scoring and prioritization: CVSS, EPSS, CISA KEV, asset-contextual risk scoring
+- Understanding of remediation workflows and the operational constraints on patching
+- OT/ICS exposure management awareness (if the organization has OT)
+- Data analysis and reporting: ability to produce actionable metrics from scan data
+- Scripting and automation: Python, PowerShell, or equivalent
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-12+ years in cybersecurity, with 3+ years in exposure management - Bachelor's degree or equivalent experience - Relevant certifications: CISSP, GCIH, GMON, or equivalent
+- 5-12+ years in cybersecurity, with 3+ years in exposure management
+- Bachelor's degree or equivalent experience
+- Relevant certifications: CISSP, GCIH, GMON, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +142,7 @@ Competency expectations for this role follow the Risk pillar behavioral anchors 
 
 ## 10. Success Profile
 
-An Exposure Management Lead is successful when the organization knows its exposure posture in real time and is actively reducing it. Key indicators: observation coverage is complete across all in-scope assets; confirmed exposure age is trending down, not up; remediation SLAs are met for each severity tier; the exposure backlog is the authoritative source of truth for exposure decisions. The lead ensures that every Critical and High finding has an owner, a plan, and a due date — and that the CISO can report exposure status to the board in under an hour.
+An Exposure Management Lead is successful when the organization knows its exposure posture in real time and is actively reducing it. Key indicators: observation coverage is complete across all in-scope assets; confirmed exposure age is trending down, not up; remediation SLAs are met for each severity tier; the exposure backlog is the authoritative source of truth for exposure decisions. The lead ensures that every Critical and High finding has an owner, a plan, and a due date, and that the CISO can report exposure status to the board in under an hour.
 
 ## 11. Career Path
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

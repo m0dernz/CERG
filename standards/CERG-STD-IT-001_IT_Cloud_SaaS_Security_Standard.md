@@ -63,7 +63,7 @@ Cloud and SaaS providers operate under a shared responsibility model. The provid
 
 > **The Shared Responsibility Trap**
 >
-> The single most common cause of cloud-related incidents is not a provider failure, it is a customer misunderstanding of which side of the line a given control sits on. Every cloud or SaaS service in use must have a documented shared responsibility mapping. Where the mapping is ambiguous, the organization assumes the obligation until the provider documents otherwise in writing.
+> The single most common cause of cloud-related incidents is not a provider failure; it is a customer misunderstanding of which side of the line a given control sits on. Every cloud or SaaS service in use must have a documented shared responsibility mapping. Where the mapping is ambiguous, the organization assumes the obligation until the provider documents otherwise in writing.
 
 ### 1.3 Relationship to Parent Policy
 

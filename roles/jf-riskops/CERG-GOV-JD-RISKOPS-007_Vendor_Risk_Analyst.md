@@ -46,7 +46,16 @@ The Vendor Risk Analyst operates the Third-Party and Supply Chain Risk Procedure
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Tier vendors by risk based on data access, system integration, and business criticality - Conduct vendor security assessments: questionnaires, evidence review, and where warranted, remote or on-site assessment - Review vendor contracts for security requirements, including breach notification, data handling, right-to-audit, and termination clauses - Track vendor assessment findings and verify remediation - Maintain the vendor risk register: tiering, assessment status, findings, and risk ratings - Monitor vendor security posture changes: breach notifications, merger/acquisition, service changes - Assess third-party AI services for security risk: data handling, model supply chain, prompt injection exposure - Coordinate with Legal, Procurement, and business owners to ensure security requirements are included in vendor relationships - Support incident response for supply-chain compromises: identifying affected vendors, assessing exposure, and coordinating vendor communication - Participate in Supply Chain Coordination Team (SCCT) activities
+- Tier vendors by risk based on data access, system integration, and business criticality
+- Conduct vendor security assessments: questionnaires, evidence review, and where warranted, remote or on-site assessment
+- Review vendor contracts for security requirements, including breach notification, data handling, right-to-audit, and termination clauses
+- Track vendor assessment findings and verify remediation
+- Maintain the vendor risk register: tiering, assessment status, findings, and risk ratings
+- Monitor vendor security posture changes: breach notifications, merger/acquisition, service changes
+- Assess third-party AI services for security risk: data handling, model supply chain, prompt injection exposure
+- Coordinate with Legal, Procurement, and business owners to ensure security requirements are included in vendor relationships
+- Support incident response for supply-chain compromises: identifying affected vendors, assessing exposure, and coordinating vendor communication
+- Participate in Supply Chain Coordination Team (SCCT) activities
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +65,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Third-party risk management frameworks and methodologies - Vendor security assessment techniques: questionnaire design, evidence evaluation, control validation - Contract review for security and data protection requirements - Understanding of common vendor risks: data residency, subcontractor cascading, concentration risk, shared responsibility model misunderstandings - Cloud and SaaS security assessment - Supply chain risk: software supply chain (SBOM, dependency risk), hardware supply chain, managed service providers - Regulatory requirements for vendor oversight under applicable frameworks (NERC-CIP, CMMC, SOX, GDPR)
+- Third-party risk management frameworks and methodologies
+- Vendor security assessment techniques: questionnaire design, evidence evaluation, control validation
+- Contract review for security and data protection requirements
+- Understanding of common vendor risks: data residency, subcontractor cascading, concentration risk, shared responsibility model misunderstandings
+- Cloud and SaaS security assessment
+- Supply chain risk: software supply chain (SBOM, dependency risk), hardware supply chain, managed service providers
+- Regulatory requirements for vendor oversight under applicable frameworks (NERC-CIP, CMMC, SOX, GDPR)
 
 ### 5.2 Technical Skills
 
@@ -94,7 +109,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-12+ years in cybersecurity, vendor risk management, or IT audit - Bachelor's degree or equivalent experience - Relevant certifications: CISA, CISSP, CTPRP, or equivalent
+- 3-12+ years in cybersecurity, vendor risk management, or IT audit
+- Bachelor's degree or equivalent experience
+- Relevant certifications: CISA, CISSP, CTPRP, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +160,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

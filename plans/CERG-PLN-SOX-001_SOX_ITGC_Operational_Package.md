@@ -44,7 +44,7 @@ This package fills that gap. It assumes the organization is a publicly-traded U.
 
 > **The CERG SOX Model in One Sentence**
 >
-> SOX is not a separate control universe, it is a scope filter over the controls CERG already operates, with formal documentation and quarterly testing for the systems that touch financial reporting.
+> SOX is not a separate control universe; it is a scope filter over the controls CERG already operates, with formal documentation and quarterly testing for the systems that touch financial reporting.
 
 ---
 
@@ -174,7 +174,7 @@ CB-001 §10.1 SOX crosswalk and §7.1 Inheritance establish that SOC 1 reports c
 
 | **Step** | **Action** | **Owner** | **Cadence** |
 |---|---|---|---|
-| 1 | Identify all SOX-relevant systems hosted by external providers (IaaS, PaaS, SaaS) — sourced from SOX-Relevant System Register (Section 3) | SOX ITGC Lead | Quarterly + on new system onboarding |
+| 1 | Identify all SOX-relevant systems hosted by external providers (IaaS, PaaS, SaaS), sourced from SOX-Relevant System Register (Section 3) | SOX ITGC Lead | Quarterly + on new system onboarding |
 | 2 | Request SOC 1 Type II report from each provider (covering the most recent audit period) | SOX ITGC Lead | Within 30 days of provider's report issuance OR 90 days before external auditor testing |
 | 3 | Verify report covers the correct period (must overlap with CERG's SOX year) | SOX ITGC Lead | On receipt |
 | 4 | Confirm report is from a licensed CPA firm and includes the service auditor's opinion | SOX ITGC Lead | On receipt |

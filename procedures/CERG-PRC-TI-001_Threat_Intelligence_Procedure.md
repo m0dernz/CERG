@@ -328,7 +328,7 @@ The quarterly Threat Landscape Assessment is an intake source for the Lessons Le
 
 ## 10. External Collaboration and Information Sharing
 
-Adaptive maturity expects bidirectional information sharing : not just consuming threat intelligence, but contributing back, participating in communities, and learning from peers' incidents. This section defines the external collaboration requirements for CERG.
+Adaptive maturity expects bidirectional information sharing: not just consuming threat intelligence, but contributing back, participating in communities, and learning from peers' incidents. This section defines the external collaboration requirements for CERG.
 
 ### 10.1 ISAC / ISAO Membership
 
@@ -375,7 +375,7 @@ The review answers four questions:
 At least annually, CERG contributes back to the ISAC or security community. Minimum contribution: sanitized lessons learned, threat observations, or control effectiveness data. This is both an Adaptive indicator in NIST CSF assessments and a professional obligation.
 
 Acceptable contributions include:
-- Sanitized incident lessons (what happened, what worked, what did not : without attribution or sensitive detail)
+- Sanitized incident lessons (what happened, what worked, what did not, without attribution or sensitive detail)
 - Novel threat observations or TTPs
 - Control effectiveness insights ("we found that control X was consistently ineffective in Y scenario")
 - Tool or technique evaluations

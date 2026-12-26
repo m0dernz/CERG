@@ -51,7 +51,7 @@ This procedure defines how CERG collects, analyzes, and converts after-action fi
 
 1. **Every significant event produces a lesson.** After every incident, pen test, red team engagement, audit, exercise, and near-miss, a structured after-action artifact is produced. The default is to produce one; omitting one requires a documented rationale.
 2. **Lessons are aggregated, not siloed.** A single incident review that stays in the IR team's folder is wasted. Lessons from all sources are collected into a single aggregation point for cross-cutting analysis.
-3. **Lessons produce program changes, not just fixes.** The standard pattern : find a vulnerability, fix it, close the ticket : is operational hygiene, not program improvement. Program improvement is: "Why did four of six DMZ servers share the same misconfiguration, and what standard or procedure must change so the next six servers do not repeat it?"
+3. **Lessons produce program changes, not just fixes.** The standard pattern (find a vulnerability, fix it, close the ticket) is operational hygiene, not program improvement. Program improvement is: "Why did four of six DMZ servers share the same misconfiguration, and what standard or procedure must change so the next six servers do not repeat it?"
 4. **Every improvement is verified.** A change that is not verified to have worked is not complete. The next review cycle checks whether prior improvements had their intended effect.
 5. **Improvements are tracked separately from risks.** The risk register tracks risks. The improvement register (CERG-GOV-IMPREG-001) tracks program changes. Conflating them creates noise in both.
 
@@ -98,7 +98,7 @@ The following events trigger a lessons-learned artifact. Each source names the a
 
 > **Near-Miss Definition**
 >
-> A near-miss is an event that met detection thresholds but was contained before operational impact. Examples: a phishing campaign that reached user inboxes but was reported before any credential was harvested; an unauthorized lateral movement attempt that was blocked by network segmentation; a configuration change that would have created an exposure window but was caught by pre-production review before reaching production. Near-misses are the cheapest lessons the organization will ever get : the cost of analysis is orders of magnitude below the cost of the incident that did not happen.
+> A near-miss is an event that met detection thresholds but was contained before operational impact. Examples: a phishing campaign that reached user inboxes but was reported before any credential was harvested; an unauthorized lateral movement attempt that was blocked by network segmentation; a configuration change that would have created an exposure window but was caught by pre-production review before reaching production. Near-misses are the cheapest lessons the organization will ever get: the cost of analysis is orders of magnitude below the cost of the incident that did not happen.
 
 ### 3.1 Lesson Artifact Format
 
@@ -169,7 +169,7 @@ Once per quarter, aligned with the CERG leadership review cadence (GOV-CAL-001 S
 ### 5.2 Agenda
 
 1. **Roll call of open lessons:** all lessons from the trailing quarter, grouped by severity
-2. **Cross-source pattern analysis:** are the same root causes appearing across incident reviews, pen tests, and audits? This is the primary value of aggregation : patterns invisible to any single source become visible when all sources are analyzed together
+2. **Cross-source pattern analysis:** are the same root causes appearing across incident reviews, pen tests, and audits? This is the primary value of aggregation: patterns invisible to any single source become visible when all sources are analyzed together
 3. **Root cause clustering:** group lessons by common root cause. Name the systemic weakness each cluster represents
 4. **Improvement backlog ranking:** produce a ranked list of proposed program improvements. Ranking factors: number of source types that produced the pattern, potential impact if unaddressed, effort to implement, alignment with current CISO priorities
 5. **Prior-quarter verification:** review improvements that were closed in the prior quarter's aggregation. For each: did the intended effect materialize? (See Section 8)
@@ -265,11 +265,11 @@ Verification occurs at the quarterly Lessons Aggregation Review (Section 5). Imp
 
 - **Effective:** the improvement produced the intended effect. Improvement is closed.
 - **Partially effective:** the improvement helped but did not fully resolve the root cause. Improvement remains open with an amended approach.
-- **Ineffective:** the improvement did not produce the intended effect. Improvement is re-opened with additional root cause analysis. The original approach is documented as "attempted and ineffective" : the lesson from the failed improvement is itself a lesson.
+- **Ineffective:** the improvement did not produce the intended effect. Improvement is re-opened with additional root cause analysis. The original approach is documented as "attempted and ineffective": the lesson from the failed improvement is itself a lesson.
 
 > **The Verification Honesty Rule**
 >
-> The program that marks every improvement "Effective" without evidence is performing, not improving. An ineffective improvement is not a failure : it is a data point that sharpens the next attempt. The scar tissue from a failed improvement is worth more than a dozen unverified claims of success. Record the failure honestly and move to the next approach.
+> The program that marks every improvement "Effective" without evidence is performing, not improving. An ineffective improvement is not a failure; it is a data point that sharpens the next attempt. The scar tissue from a failed improvement is worth more than a dozen unverified claims of success. Record the failure honestly and move to the next approach.
 
 ### 8.3 Re-Opened Improvements
 

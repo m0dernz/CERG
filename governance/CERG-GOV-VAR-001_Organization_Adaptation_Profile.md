@@ -36,7 +36,7 @@
 
 ## 1. Purpose and Scope
 
-The CERG README says: "Drop it in, adapt the names and org structure to fit yours, and you have a functioning program." That sentence hides a problem. There has never been a map of *what* to adapt. An adopter who wants to change "the organization" to their own name, or scale the headcount figures down, or swap the illustrative sector, has had to read all 28 documents and find every occurrence by hand. That is slow, it is error-prone, and it is the kind of work that gets done once and then drifts.
+The CERG README says: "Drop it in, adapt the names and org structure to fit yours, and you have a functioning program." That sentence hides a problem. There has never been a map of *what* to adapt. An adopter who wants to change "the organization" to their own name, or scale the headcount figures down, or swap the illustrative sector, has had to read all 28 documents and find every occurrence by hand. That is slow; it is error-prone; and it is the kind of work that gets done once and then drifts.
 
 This document removes that problem. It defines a token scheme, ships a single values file an organization fills in once, and ships a render tool that produces an organization-specific copy of the entire corpus in one command.
 

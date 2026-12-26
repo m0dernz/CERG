@@ -46,7 +46,7 @@
 
 The policy makes third-party and supply-chain security Principle 8. Subordinate standards each impose specific requirements: IT/cloud/SaaS approval and attestation tracking, OT vendor assessment and CIP-013, CUI flow-down and FedRAMP equivalency, SBOM and software integrity. Until this procedure, those obligations had no shared operating model.
 
-This procedure defines how CERG engages with the broader enterprise vendor program, where CERG's cyber-specific work begins and ends, what evidence is collected at each tier, and how the program responds when a vendor is compromised. It operationalizes the edge types defined in the [Edge Register](../governance/CERG-GOV-EDG-001_Edge_Register.md) — specifically the Vendor, SaaS, and Software Supply edges.
+This procedure defines how CERG engages with the broader enterprise vendor program, where CERG's cyber-specific work begins and ends, what evidence is collected at each tier, and how the program responds when a vendor is compromised. It operationalizes the edge types defined in the [Edge Register](../governance/CERG-GOV-EDG-001_Edge_Register.md): specifically the Vendor, SaaS, and Software Supply edges.
 
 > **CERG Doesn't Own Vendor Management, It Owns the Cyber Slice**
 >
@@ -88,7 +88,7 @@ CERG accepts the **business tier** from ERM / Procurement as the starting point.
 
 ## 4. Cyber-Specific Score Adjustment
 
-CERG adjusts the vendor tier *up* only when one or more cyber-specific concerns are material. Adjustments down (vendor "isn't as critical as Business says") are not permitted, Business owns criticality.
+CERG adjusts the vendor tier *up* only when one or more cyber-specific concerns are material. Adjustments down (vendor "isn't as critical as Business says") are not permitted; Business owns criticality.
 
 ### 4.1 Adjustment Triggers
 
@@ -172,7 +172,7 @@ Not every provider relationship allows the organization to configure, monitor, p
 
 The control level is recorded per provider in the Approved Provider Catalog and re-assessed at each annual review. A provider at Contractual or Opaque levels must have a documented kill-switch procedure tested at least annually.
 
-> **CERG does not pretend to control what it cannot control.** The distinction between "we require this" and "we hope this" is not a compliance failure — it is operational honesty. Document the gap, monitor what is visible, plan the exit.
+> **CERG does not pretend to control what it cannot control.** The distinction between "we require this" and "we hope this" is not a compliance failure; it is operational honesty. Document the gap, monitor what is visible, plan the exit.
 
 ### 6.2 MSP and MSSP Hard Requirements
 
@@ -187,7 +187,7 @@ Managed Service Providers and Managed Security Service Providers operate inside 
 | **Break-glass process** | A documented break-glass procedure exists for emergency provider access that cannot follow the normal PAM path. Break-glass use triggers immediate notification to the CISO and is reviewed within 24 hours. | Break-glass event log; quarterly review of all break-glass activations |
 | **Kill-switch procedure tested quarterly** | A documented procedure exists to revoke all provider access within 60 minutes of activation. The procedure is tested at least quarterly and test results are logged. The machine-readable kill-switch schema in [`machine-readable/`](../machine-readable/) provides the artifact format. | Quarterly test log; time-to-revoke measurement |
 | **Provider access reviewed like privileged internal access** | Provider access is subject to the same access review cadence, recertification requirements, and anomalous-access detection as internal privileged users per [CERG-PRC-AC-002](CERG-PRC-AC-002_Access_Management_Runbook.md). | Access review records; recertification status |
-| **Separate incident path for provider compromise** | A documented incident response path exists for "provider compromise with uncertain blast radius." This path is distinct from standard incident response — it assumes the attacker may have visibility into the organization's incident coordination channels if the provider's systems are compromised. | SCCT activation records; annual tabletop exercise |
+| **Separate incident path for provider compromise** | A documented incident response path exists for "provider compromise with uncertain blast radius." This path is distinct from standard incident response; it assumes the attacker may have visibility into the organization's incident coordination channels if the provider's systems are compromised. | SCCT activation records; annual tabletop exercise |
 
 **MSP/MSSP onboarding requires:** contract language covering all eight requirements, evidence of the provider's own security posture (SOC 2 Type II or equivalent), a completed shared responsibility matrix, and a successful kill-switch test before production access is granted.
 
@@ -317,7 +317,7 @@ International access to in-scope systems and data is **denied by default**. Wher
 All internal production builds shall generate an SBOM as a pipeline artifact:
 
 - **Build-time:** Generate CycloneDX SBOM from lockfiles / dependency graph (Syft, Trivy, or language-native tool)
-- **Scan:** Immediate vulnerability scan against generated SBOM — fail build on Critical/High without VEX
+- **Scan:** Immediate vulnerability scan against generated SBOM: fail build on Critical/High without VEX
 - **Sign:** Cosign/Sigstore sign the SBOM artifact
 - **Publish:** Push SBOM to artifact registry and CERG SBOM registry (machine-readable consumer)
 - **Gate:** Production promotion requires `approval_status = approved` for the build's SBOM

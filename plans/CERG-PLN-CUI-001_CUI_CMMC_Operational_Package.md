@@ -354,7 +354,7 @@ Interviews simulate C3PAO assessor interaction with key personnel.
 | Scope and Methodology | Assessment boundary, assessor roles, evidence window, interview participants |
 | Practice-by-Practice Results | Full matrix: practice ID, scoring, observations, evidence state |
 | Findings Detail | Each NOT MET practice: deficiency description, root cause, evidence gap analysis, risk impact |
-| Strengths | Practices where evidence is exemplary — maintain as-is |
+| Strengths | Practices where evidence is exemplary: maintain as-is |
 | Interview Observations | Notable themes, awareness gaps, procedural inconsistencies |
 | Recommendations | Prioritised remediation actions with owners and target dates |
 

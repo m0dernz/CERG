@@ -41,13 +41,13 @@
 
 ## 1. Purpose and Philosophy
 
-This procedure establishes CERG's exposure management program — the discipline of understanding which weaknesses actually threaten the organization, not which ones a scanner reports.
+This procedure establishes CERG's exposure management program: the discipline of understanding which weaknesses actually threaten the organization, not which ones a scanner reports.
 
 ### 1.1 The Operating Premise
 
 > **A scanner report is inventory data. It is not the exposure management program.**
 >
-> CERG does not measure its security posture by how many vulnerabilities a scanner finds. It measures posture by confirmed reachable exposure, by how quickly observations are triaged into decisions, and by whether treatment actually closes the exposure path. A program that reduces total findings while leaving Internet-exposed critical exposures open is not improving — it is reorganizing failure.
+> CERG does not measure its security posture by how many vulnerabilities a scanner finds. It measures posture by confirmed reachable exposure, by how quickly observations are triaged into decisions, and by whether treatment actually closes the exposure path. A program that reduces total findings while leaving Internet-exposed critical exposures open is not improving; it is reorganizing failure.
 
 This procedure operationalizes Principle 5 of [CERG-POL-001](../governance/CERG-POL-001_Cybersecurity_Policy.md) through a fundamentally different lens than traditional scanner-driven vulnerability programs. The program does not start with "scan, score, SLA, patch/accept." It starts with the observation that most scanner output is noise, and the signal worth acting on is confirmed reachable exposure.
 
@@ -88,7 +88,7 @@ Every observation moves through a defined state pipeline. Progress between state
 
 > A CVSS 9.9 Apache finding on a host where Apache is not running, ports 80/443 are blocked, and no reachable service path exists is not a material vulnerability. It is a scanner observation until exposure is confirmed.
 >
-> A scanner can be technically correct — Apache 2.4.51 is installed, and CVE-2024-XXXX applies to that version — and still not identify exploitable exposure. The word "false positive" is the wrong bucket for many of these cases. The scanner was right about the software version. It was wrong about the risk.
+> A scanner can be technically correct (Apache 2.4.51 is installed, and CVE-2024-XXXX applies to that version) and still not identify exploitable exposure. The word "false positive" is the wrong bucket for many of these cases. The scanner was right about the software version. It was wrong about the risk.
 >
 > Use states, not a binary "real/false" toggle.
 
@@ -148,7 +148,7 @@ All observations enter the pipeline with source metadata, a timestamp, and the r
 
 ### 4.3 External Reports and Supply Chain
 
-External researcher reports and supply-chain advisories follow the same pipeline. See Sections 3.1 and 3.2 of the prior version for detailed intake workflows — those processes are unchanged and remain in force as operational sub-procedures.
+External researcher reports and supply-chain advisories follow the same pipeline. See Sections 3.1 and 3.2 of the prior version for detailed intake workflows: those processes are unchanged and remain in force as operational sub-procedures.
 
 ---
 
@@ -197,7 +197,7 @@ A claimed control is not sufficient. Absent, stale, irrelevant, failed, or degra
 
 ### 6.2 KEV Acceleration
 
-If the observation matches a CISA Known Exploited Vulnerabilities (KEV) entry and the asset is confirmed real, the exposure path assessment is accelerated regardless of CVSS score. A KEV entry means active exploitation exists in the wild — the assessment shifts from "is this exploitable" to "is this already being exploited against us."
+If the observation matches a CISA Known Exploited Vulnerabilities (KEV) entry and the asset is confirmed real, the exposure path assessment is accelerated regardless of CVSS score. A KEV entry means active exploitation exists in the wild: the assessment shifts from "is this exploitable" to "is this already being exploited against us."
 
 ---
 
@@ -306,7 +306,7 @@ Patch hygiene is a distinct discipline from exposure management. It is necessary
 
 ### 10.1 What Patch Hygiene Is
 
-Patch hygiene keeps platforms supportable, reduces configuration drift, prevents known-weakness accumulation, and satisfies compliance requirements that mandate currency. It is a maintenance function — like oil changes for a vehicle. It prevents future problems; it does not fix today's exposures.
+Patch hygiene keeps platforms supportable, reduces configuration drift, prevents known-weakness accumulation, and satisfies compliance requirements that mandate currency. It is a maintenance function, like oil changes for a vehicle. It prevents future problems; it does not fix today's exposures.
 
 ### 10.2 Patch Hygiene Cadence
 

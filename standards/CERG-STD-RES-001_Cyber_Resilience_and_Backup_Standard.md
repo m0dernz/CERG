@@ -65,7 +65,7 @@ CERG produces inputs to Enterprise BCP: tested cyber recovery plans, RTO/RPO act
 
 ## 3. Recovery Tiers and RTO/RPO Model
 
-Every in-scope asset has a CERG recovery tier. The tier drives RTO/RPO targets, backup frequency, immutability requirements, and restoration test cadence. Tiering is owned by Engineering in partnership with the business and Enterprise BCP, the business sets criticality, CERG sets the cyber tier consistent with criticality.
+Every in-scope asset has a CERG recovery tier. The tier drives RTO/RPO targets, backup frequency, immutability requirements, and restoration test cadence. Tiering is owned by Engineering in partnership with the business and Enterprise BCP: the business sets criticality, CERG sets the cyber tier consistent with criticality.
 
 | **Tier** | **Description** | **RTO (Cyber)** | **RPO** | **Backup Frequency** | **Restoration Test** |
 |---|---|---|---|---|---|

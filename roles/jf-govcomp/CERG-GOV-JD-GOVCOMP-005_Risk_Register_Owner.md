@@ -46,7 +46,14 @@ The Risk Register Owner operates the Risk Register and Exception Process. They c
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Operate and maintain the risk register: ensure every identified risk is recorded with owner, severity, disposition, treatment plan, and review date - Run the Monthly Risk Register Review: prepare the agenda, facilitate the review, record decisions, and track action items - Govern the risk exception process: track exception requests, compensating controls, approval authority, and expiration dates - Record post-incident risks from Incident Response after-action reviews - Ensure risk data feeds the CISO dashboard and board reporting - Maintain the risk taxonomy and ensure consistent risk scoring across the register - Escalate overdue risk reviews, unowned risks, and risks approaching their acceptance expiration - Partner with pillar leaders to ensure risk treatment plans are actionable and tracked
+- Operate and maintain the risk register: ensure every identified risk is recorded with owner, severity, disposition, treatment plan, and review date
+- Run the Monthly Risk Register Review: prepare the agenda, facilitate the review, record decisions, and track action items
+- Govern the risk exception process: track exception requests, compensating controls, approval authority, and expiration dates
+- Record post-incident risks from Incident Response after-action reviews
+- Ensure risk data feeds the CISO dashboard and board reporting
+- Maintain the risk taxonomy and ensure consistent risk scoring across the register
+- Escalate overdue risk reviews, unowned risks, and risks approaching their acceptance expiration
+- Partner with pillar leaders to ensure risk treatment plans are actionable and tracked
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +63,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Risk management methodology: identification, assessment, treatment, monitoring, and reporting - Risk register operations and maintenance - Facilitation: ability to run a productive risk review meeting with senior stakeholders - Data discipline: the risk register is only as good as the data in it. Inconsistent scoring, missing owners, or stale entries degrade the entire program - Understanding of the CERG risk taxonomy, scoring methodology, and acceptance authority per the Risk Management Framework - GRC platform proficiency: Archer, ServiceNow GRC, SimpleRisk, or equivalent
+- Risk management methodology: identification, assessment, treatment, monitoring, and reporting
+- Risk register operations and maintenance
+- Facilitation: ability to run a productive risk review meeting with senior stakeholders
+- Data discipline: the risk register is only as good as the data in it. Inconsistent scoring, missing owners, or stale entries degrade the entire program
+- Understanding of the CERG risk taxonomy, scoring methodology, and acceptance authority per the Risk Management Framework
+- GRC platform proficiency: Archer, ServiceNow GRC, SimpleRisk, or equivalent
 
 ### 5.2 Technical Skills
 
@@ -94,7 +106,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-12+ years in cybersecurity, risk management, or GRC - Bachelor's degree or equivalent experience - Relevant certifications: CRISC, CISA, CISSP, or equivalent
+- 5-12+ years in cybersecurity, risk management, or GRC
+- Bachelor's degree or equivalent experience
+- Relevant certifications: CRISC, CISA, CISSP, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +157,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

@@ -46,7 +46,16 @@ The Engineering Pillar Leader is accountable for the Cyber Engineering pillar: t
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the Engineering pillar's strategy, delivery, budget, and talent - Govern the project intake and architecture review process, ensuring every material project receives appropriate security engagement - Maintain reference architecture authority for cloud, identity, OT, application, endpoint, and cryptography domains - Lead the pre-production review function and ensure go-live decisions are security-informed - Develop and maintain the technical standards authored by Engineering (configuration, resilience, cryptography, secure development, asset management, network, endpoint, AI, email security) - Align engineering resources to business verticals and ensure engineers develop genuine fluency in the systems they support - Resolve software risk-tier disputes and architectural disagreements within the pillar - Develop the Engineering leadership bench and manage team health, retention, and growth - Report Engineering posture, project portfolio status, and key risks to the CISO - Coordinate with Risk and Governance pillars to ensure threat intelligence feeds architecture decisions and standards are implementable
+- Own the Engineering pillar's strategy, delivery, budget, and talent
+- Govern the project intake and architecture review process, ensuring every material project receives appropriate security engagement
+- Maintain reference architecture authority for cloud, identity, OT, application, endpoint, and cryptography domains
+- Lead the pre-production review function and ensure go-live decisions are security-informed
+- Develop and maintain the technical standards authored by Engineering (configuration, resilience, cryptography, secure development, asset management, network, endpoint, AI, email security)
+- Align engineering resources to business verticals and ensure engineers develop genuine fluency in the systems they support
+- Resolve software risk-tier disputes and architectural disagreements within the pillar
+- Develop the Engineering leadership bench and manage team health, retention, and growth
+- Report Engineering posture, project portfolio status, and key risks to the CISO
+- Coordinate with Risk and Governance pillars to ensure threat intelligence feeds architecture decisions and standards are implementable
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +65,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Broad and deep cybersecurity engineering expertise across multiple domains (cloud, identity, application security, or OT) - Architecture and design review leadership: ability to evaluate complex system designs for security adequacy - People leadership: demonstrated ability to lead, develop, and retain a team of senior technical engineers - Program management: ability to manage a portfolio of 50+ concurrent project engagements - Cross-functional collaboration: ability to work effectively with IT, OT, business, and vendor engineering teams - Budget and vendor management: experience with security tooling procurement and vendor relationship management
+- Broad and deep cybersecurity engineering expertise across multiple domains (cloud, identity, application security, or OT)
+- Architecture and design review leadership: ability to evaluate complex system designs for security adequacy
+- People leadership: demonstrated ability to lead, develop, and retain a team of senior technical engineers
+- Program management: ability to manage a portfolio of 50+ concurrent project engagements
+- Cross-functional collaboration: ability to work effectively with IT, OT, business, and vendor engineering teams
+- Budget and vendor management: experience with security tooling procurement and vendor relationship management
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,10 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 15+ years in cybersecurity or IT, with 8+ years in security engineering or architecture leadership - 5+ years of people management at increasing scope - Bachelor's degree in a relevant technical field; advanced degree preferred - Relevant certifications: CISSP, CCSP, SANS GIAC, or equivalent
+- 15+ years in cybersecurity or IT, with 8+ years in security engineering or architecture leadership
+- 5+ years of people management at increasing scope
+- Bachelor's degree in a relevant technical field; advanced degree preferred
+- Relevant certifications: CISSP, CCSP, SANS GIAC, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +160,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

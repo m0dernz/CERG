@@ -100,7 +100,7 @@ The following are common evidence submissions that should be rejected. Each repr
 
 **What it looks like:** An email thread where someone asks "is the access review done?" and someone replies "yes, done."
 
-**Why it fails:** An email is an assertion, not evidence. It does not show what was reviewed, what was found, what was remediated, or who performed the work. It does not prove the control operated — it proves someone sent an email.
+**Why it fails:** An email is an assertion, not evidence. It does not show what was reviewed, what was found, what was remediated, or who performed the work. It does not prove the control operated; it proves someone sent an email.
 
 **What to request instead:** The access review output: population list, sample methodology (if sampled), findings, remediations, reviewer sign-off with date.
 
@@ -132,7 +132,7 @@ The following are common evidence submissions that should be rejected. Each repr
 
 **What it looks like:** A vulnerability scan report with 10,000 findings. No indication of which assets were scanned, which were excluded, or why.
 
-**Why it fails:** Without scope definition, you cannot determine whether the scan covered the assets it needed to cover. A scan of 80% of assets with 10,000 findings may be worse than a scan of 100% of assets with 12,000 findings — but you cannot tell from the report alone.
+**Why it fails:** Without scope definition, you cannot determine whether the scan covered the assets it needed to cover. A scan of 80% of assets with 10,000 findings may be worse than a scan of 100% of assets with 12,000 findings, but you cannot tell from the report alone.
 
 **What to request instead:** Scan configuration showing target scope, exclusions with rationale, and scan date. The report should include "X of Y assets scanned; Z excluded with documented rationale."
 
@@ -207,7 +207,7 @@ This section is the canonical CERG sampling standard for evidence review and con
 
 ### When Full-Population Testing Is Required
 
-- The population is small (<30 items) — test all of them
+- The population is small (<30 items): test all of them
 - The control is Tier 0/Tier 1 (Crown Jewel / Critical systems)
 - The control has previously failed
 - A regulatory requirement mandates full-population testing

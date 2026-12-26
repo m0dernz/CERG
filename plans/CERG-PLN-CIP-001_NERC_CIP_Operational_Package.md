@@ -85,7 +85,7 @@ CIP-002 requires identification and categorization of BES Cyber Systems. CERG ca
 2. **Apply Attachment 1 criteria** (Section 1, High Impact criteria; Section 2, Medium Impact; everything else Low).
 3. **Group BCAs into BES Cyber Systems** along functional / physical lines per operator input.
 4. **Identify associated systems**: EACMS, PACS, PCAs, BCSI repositories.
-5. **Document the rationale** for each categorization, the assessor will want to see it.
+5. **Document the rationale** for each categorization; the assessor will want to see it.
 6. **Review annually** and on material grid configuration / asset changes.
 
 The categorization is reflected in the asset inventory and drives every subsequent CIP obligation.
@@ -157,7 +157,7 @@ The enterprise exposure management procedure ([`CERG-PRC-VM-001`](../procedures/
 ### 7.3 Patching
 
 - Patch evaluation cadence per CIP-007 R2.
-- Patch deployment per CIP-010 R1, configuration changes require baseline update, security impact analysis, and authorization.
+- Patch deployment per CIP-010 R1; configuration changes require baseline update, security impact analysis, and authorization.
 - Patch evidence retained in the Evidence Library per CIP-007 R2.4.
 
 ### 7.4 Documentation
@@ -348,7 +348,7 @@ Sensor placement follows the ESP/EAP topology documented in Section 5 and the IT
 #### Sensor Density Guidelines
 
 - Each Medium Impact ESP: Minimum 1 sensor covering EAP ingress/egress.
-- Each High Impact ESP: Minimum 2 sensors — one at EAP boundary, one for interior east-west monitoring.
+- Each High Impact ESP: Minimum 2 sensors: one at EAP boundary, one for interior east-west monitoring.
 - Any ESP with >50 BCA devices: Add 1 sensor per additional 50 BCAs or fraction thereof, distributed across logical segments.
 - Sensor coverage evidence: Documented in the ESP/EAP topology diagram (Section 5) with sensor locations annotated.
 

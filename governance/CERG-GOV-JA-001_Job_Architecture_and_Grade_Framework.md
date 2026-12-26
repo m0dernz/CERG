@@ -155,7 +155,7 @@ The first-line people leader. A Manager leads a small team of individual contrib
 
 | Dimension | Expectation |
 |---|---|
-| **Span of Control** | 3-8 direct reports. All reports operate within the same functional domain (e.g., a Exposure Management team, a Cloud Security Engineering team). |
+| **Span of Control** | 3-8 direct reports. All reports operate within the same functional domain (e.g., an Exposure Management team, a Cloud Security Engineering team). |
 | **Scope** | Accountable for the team's delivery against defined objectives. Translates pillar goals into team tasks. Runs team rituals (standups, retrospectives, 1:1s). |
 | **People Leadership** | Hires, onboards, develops, and performance-manages their team. Conducts regular 1:1s with meaningful development conversations. Manages performance issues promptly. |
 | **Technical Fluency** | Retains working knowledge of their team's domain. Can review and approve the team's technical output. Does not need to be the deepest expert on the team, but must be capable of evaluating expert work. |

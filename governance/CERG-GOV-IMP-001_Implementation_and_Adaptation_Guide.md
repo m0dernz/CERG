@@ -4,7 +4,7 @@
 
 ---
 
-> **Not Legal or Regulatory Advice.** CERG provides a framework and sample operating artifacts. It does not determine legal obligations, registered-entity status, contract scope, or certification readiness. Organizations must validate regulatory applicability with qualified counsel, compliance leadership, and assessors. References to NERC-CIP, CMMC, SOX, ISO 27001, and privacy regulations are for integration mapping — they do not constitute compliance claims.
+> **Not Legal or Regulatory Advice.** CERG provides a framework and sample operating artifacts. It does not determine legal obligations, registered-entity status, contract scope, or certification readiness. Organizations must validate regulatory applicability with qualified counsel, compliance leadership, and assessors. References to NERC-CIP, CMMC, SOX, ISO 27001, and privacy regulations are for integration mapping; they do not constitute compliance claims.
 
 
 | | |
@@ -41,7 +41,7 @@
 
 ## 1. Purpose and Scope
 
-CERG is a cybersecurity operating model starter kit — the spine, artifacts, workflows, and evidence model to run a program. What it has needed is a clear on-ramp: a single document that tells an organization which has just forked the repository what to do on Monday morning.
+CERG is a cybersecurity operating model starter kit: the spine, artifacts, workflows, and evidence model to run a program. What it has needed is a clear on-ramp: a single document that tells an organization which has just forked the repository what to do on Monday morning.
 
 This is that document. It is the first thing a new adopter should read after the [README](../README.md) and the [`CERG-GOV-FRM-001`](CERG-GOV-FRM-001_CERG_Framework.md) framework narrative.
 

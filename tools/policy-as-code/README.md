@@ -11,8 +11,8 @@ This directory contains reference implementations of **policy-as-code** patterns
 | File | What It Shows | CERG Controls Mapped |
 |------|--------------|---------------------|
 | [`dish-baseline-opa.rego`](./dish-baseline-opa.rego) | DISH secure configuration baseline as OPA/Rego policies for Linux password policy and Windows audit policy | `CERG-STD-CFG-001` §4, §5 |
-| [`arch-review-gate.yml`](./arch-review-gate.yml) | Architecture review gate as a GitHub Actions workflow — blocks PRs missing required artifacts | `PRC-AR-001`, `FLOW-001 F-02` |
-| [`admission-control.yml`](./admission-control.yml) | Change management admission control as a GitHub Actions workflow — enforces evidence + approval gates | `FLOW-001 F-01`, `RMF-001 §9.7` |
+| [`arch-review-gate.yml`](./arch-review-gate.yml) | Architecture review gate as a GitHub Actions workflow: blocks PRs missing required artifacts | `PRC-AR-001`, `FLOW-001 F-02` |
+| [`admission-control.yml`](./admission-control.yml) | Change management admission control as a GitHub Actions workflow: enforces evidence + approval gates | `FLOW-001 F-01`, `RMF-001 §9.7` |
 
 ## How to Use
 

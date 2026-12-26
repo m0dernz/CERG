@@ -46,7 +46,14 @@ The OT Risk Analyst owns OT-safe vulnerability assessment and industrial control
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Conduct OT-safe vulnerability assessments: passive scanning, protocol-aware assessment, and where appropriate, controlled active scanning during maintenance windows - Track ICS-specific threat actors and campaigns: their targets, TTPs, and relevance to the organization's OT environment - Produce OT threat intelligence products for OT operators, Engineering, and leadership - Map OT threats to MITRE ATT&CK for ICS and translate into detection and control recommendations - Partner with OT Security Engineer to prioritize remediation based on operational context - Support the NERC-CIP compliance program with OT vulnerability data and risk assessments - Support incident response for OT incidents with threat context and containment guidance that respects operational constraints - Maintain OT-specific vulnerability and threat intelligence tooling
+- Conduct OT-safe vulnerability assessments: passive scanning, protocol-aware assessment, and where appropriate, controlled active scanning during maintenance windows
+- Track ICS-specific threat actors and campaigns: their targets, TTPs, and relevance to the organization's OT environment
+- Produce OT threat intelligence products for OT operators, Engineering, and leadership
+- Map OT threats to MITRE ATT&CK for ICS and translate into detection and control recommendations
+- Partner with OT Security Engineer to prioritize remediation based on operational context
+- Support the NERC-CIP compliance program with OT vulnerability data and risk assessments
+- Support incident response for OT incidents with threat context and containment guidance that respects operational constraints
+- Maintain OT-specific vulnerability and threat intelligence tooling
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +63,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in OT/ICS environments and their operational constraints - OT vulnerability assessment tools and techniques (passive and active) - ICS threat landscape: actors, campaigns, malware (BlackEnergy, CrashOverride, Triton/Trisis, Pipedream/Incontroller) - MITRE ATT&CK for ICS - NERC-CIP requirements, particularly CIP-007 and CIP-010 - Understanding of OT operational constraints: safety systems, real-time requirements, change windows
+- Deep expertise in OT/ICS environments and their operational constraints
+- OT vulnerability assessment tools and techniques (passive and active)
+- ICS threat landscape: actors, campaigns, malware (BlackEnergy, CrashOverride, Triton/Trisis, Pipedream/Incontroller)
+- MITRE ATT&CK for ICS
+- NERC-CIP requirements, particularly CIP-007 and CIP-010
+- Understanding of OT operational constraints: safety systems, real-time requirements, change windows
 
 ### 5.2 Technical Skills
 
@@ -94,7 +106,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-15+ years in OT/ICS environments, with 3+ years of cybersecurity focus - Bachelor's degree in engineering or equivalent OT experience - Relevant certifications: GICSP, GRID, CISSP, or equivalent
+- 5-15+ years in OT/ICS environments, with 3+ years of cybersecurity focus
+- Bachelor's degree in engineering or equivalent OT experience
+- Relevant certifications: GICSP, GRID, CISSP, or equivalent
 
 ### 7.2 Certifications
 
@@ -127,7 +141,7 @@ Competency expectations for this role follow the Risk pillar behavioral anchors 
 
 ## 10. Success Profile
 
-An OT Risk Analyst is successful when OT risk is measured, tracked, and managed with the same rigor as IT risk — while respecting OT operational constraints. Key indicators: the OT risk register covers all critical industrial control systems; risk assessments incorporate both cybersecurity and safety impact; findings are prioritized by actual operational risk, not CVSS alone; OT-specific threat intelligence feeds into risk assessments. The analyst speaks the language of both control engineers and security professionals fluently.
+An OT Risk Analyst is successful when OT risk is measured, tracked, and managed with the same rigor as IT risk, while respecting OT operational constraints. Key indicators: the OT risk register covers all critical industrial control systems; risk assessments incorporate both cybersecurity and safety impact; findings are prioritized by actual operational risk, not CVSS alone; OT-specific threat intelligence feeds into risk assessments. The analyst speaks the language of both control engineers and security professionals fluently.
 
 ## 11. Career Path
 
@@ -143,7 +157,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

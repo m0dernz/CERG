@@ -212,7 +212,7 @@ Weak cross-reference:
 
 ### 7.1 Stable Section ID Convention
 
-CERG documents use numeric section numbers (e.g., `§9.7`) for sequential structure. However, cross-document references to numeric sections are fragile — renumbering a section in one document breaks references in all documents that point to the old number. To mitigate this, every substantive section SHOULD carry a stable anchor ID in addition to its numeric section heading.
+CERG documents use numeric section numbers (e.g., `§9.7`) for sequential structure. However, cross-document references to numeric sections are fragile: renumbering a section in one document breaks references in all documents that point to the old number. To mitigate this, every substantive section SHOULD carry a stable anchor ID in addition to its numeric section heading.
 
 #### Anchor ID Pattern
 
@@ -281,7 +281,7 @@ When section numbering changes in any document (insert, delete, or reorder secti
 
 2. **Update numeric references.** Replace each occurrence of the old section number with the new one in the referencing documents.
 
-3. **Verify stable anchors.** If the renumbered section has a stable anchor (per §7.1), the anchor reference does NOT need updating — this is the benefit of stable anchors.
+3. **Verify stable anchors.** If the renumbered section has a stable anchor (per §7.1), the anchor reference does NOT need updating; this is the benefit of stable anchors.
 
 4. **Update TOC in the changed document.** The Table of Contents must reflect new section numbers and anchor links.
 

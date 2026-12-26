@@ -54,7 +54,7 @@ Before adopting, read at least one [Day in the Life story](../examples/day-in-th
 
 ## 2. What Not to Adopt Yet
 
-The full CERG corpus is designed for a mature, fully-staffed program. Adopting everything on day one is the most common failure mode. Start with the spine — the minimum set of documents needed to run a security program — and layer on the rest as your program matures.
+The full CERG corpus is designed for a mature, fully-staffed program. Adopting everything on day one is the most common failure mode. Start with the spine, the minimum set of documents needed to run a security program, and layer on the rest as your program matures.
 
 ### Adopt First (The Spine)
 
@@ -119,7 +119,7 @@ These are the ways CERG adoption fails. If you recognize your organization in an
 
 **What it looks like:** "We only have a small team, so we deleted the roles we cannot staff separately."
 
-**Why it fails:** The canonical roles define the work that needs to be done, not the headcount. When you delete a role, you delete the accountability for that work. The work still exists — it just has no owner.
+**Why it fails:** The canonical roles define the work that needs to be done, not the headcount. When you delete a role, you delete the accountability for that work. The work still exists; it just has no owner.
 
 **Fix:** Consolidate roles onto fewer people, but keep the accountability assignments visible. Use the scaling map in RAC-001 §8. Document every consolidation in the Decision Log. Example: "Governance Pillar Leader also serves as Risk Register Owner and Evidence Librarian" — not "deleted Risk Register Owner."
 
@@ -127,7 +127,7 @@ These are the ways CERG adoption fails. If you recognize your organization in an
 
 **What it looks like:** Mark every control "Implemented" because a policy says it should exist. No evidence. No testing. No validation.
 
-**Why it fails:** Control status without evidence is a claim, not a fact. When an incident or audit exposes the gap, the gap was always there — the status just hid it.
+**Why it fails:** Control status without evidence is a claim, not a fact. When an incident or audit exposes the gap, the gap was always there; the status just hid it.
 
 **Fix:** Use the control status decision tree: Applicable? → Designed? → Operating? → Evidenced? Mark "Partially Implemented" or "Planned" where evidence is absent. An honest gap is better than a false claim.
 
@@ -209,7 +209,7 @@ A capability exists only when the organization can perform the work, produce evi
 
 ## 4. The Decision Log
 
-Every tailoring decision — every document deferred, every role consolidated, every threshold changed — must be captured. Without a decision log, future team members, auditors, and assessors cannot understand why the program looks the way it does.
+Every tailoring decision, every document deferred, every role consolidated, every threshold changed, must be captured. Without a decision log, future team members, auditors, and assessors cannot understand why the program looks the way it does.
 
 ### Decision Log Template
 
@@ -318,7 +318,7 @@ A risk acceptance does NOT:
 
 ## 6. Regulatory Honesty
 
-CERG references NERC-CIP, CMMC, SOX, ISO 27001, and privacy regulations. These references are for integration mapping — they do not constitute compliance claims.
+CERG references NERC-CIP, CMMC, SOX, ISO 27001, and privacy regulations. These references are for integration mapping; they do not constitute compliance claims.
 
 ### General Rule
 
@@ -340,7 +340,7 @@ For each regulatory framework referenced in CERG:
 
 For organizations pursuing CMMC:
 
-- CERG's SSP template and POA&M template are starting points. The SSP must be system-specific — describing your actual system boundary, your actual data flows, and your actual control implementation.
+- CERG's SSP template and POA&M template are starting points. The SSP must be system-specific: describing your actual system boundary, your actual data flows, and your actual control implementation.
 - POA&M acceptability has limits. Assessors evaluate whether POA&M items are credible, resourced, and scheduled. A POA&M with no owner and no due date is not acceptable under any framework.
 - Evidence must prove practices are *performed*, not just *documented*. A policy that says "we do access reviews" is not evidence that you did one.
 - CUI flow mapping is mandatory. You cannot scope CMMC without knowing where CUI enters, resides, and leaves your environment.
@@ -351,7 +351,7 @@ For organizations pursuing CMMC:
 For registered entities subject to NERC-CIP:
 
 - CERG is not a substitute for a registered entity's compliance determination. BES Cyber System classification must be entity-specific and performed by qualified personnel.
-- CIP evidence must be retained per the applicable CIP standard's retention requirements — which may exceed CERG's general evidence retention guidance.
+- CIP evidence must be retained per the applicable CIP standard's retention requirements, which may exceed CERG's general evidence retention guidance.
 - Deviations from CIP requirements need formal handling per the applicable CIP standard, not just a CERG exception record. The CIP deviation process is a separate regulatory obligation.
 - OT scanning must be operationally approved. Vulnerability scanning in OT environments can disrupt operations, trigger safety systems, or violate maintenance windows. CERG's exposure management procedure is written for IT environments; OT scanning requires additional controls.
 - EACMS, PACS, and BCSI are CIP-specific asset classifications. Do not map these to CERG asset types without understanding the CIP definitions and scoping rules.
@@ -368,7 +368,7 @@ For organizations subject to SOX:
 
 ## 7. Role Safety for Small Teams
 
-Small teams must consolidate roles — the scaling map in RAC-001 §8 defines how. But some consolidations create unacceptable conflicts. This section defines which combinations are safe and which require compensating controls.
+Small teams must consolidate roles: the scaling map in RAC-001 §8 defines how. But some consolidations create unacceptable conflicts. This section defines which combinations are safe and which require compensating controls.
 
 ### Usually Safe Consolidations
 

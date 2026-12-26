@@ -550,7 +550,7 @@ A completed [`CERG-TMPL-AR-001`](../templates/CERG-TMPL-AR-001_Architecture_and_
 
 > **Baseline Establishment**
 >
-> Where a metric is marked "Baseline to be established in first year of operation," the CERG Risk Pillar collects 12 months of data and proposes Green/Amber/Red thresholds at the next annual review. Prior to baseline, the metric is reported without RAG coloring.
+> Where a metric is marked "Baseline to be established in first year of operation," the CERG Risk Pillar collects 12 months of data and proposes Green/Amber/Red thresholds at the next annual review. Before baseline, the metric is reported without RAG coloring.
 
 ---
 ## 13. Regulatory and Framework Alignment Summary
@@ -635,7 +635,7 @@ Good governance makes projects faster because teams can design correctly before 
 
 > **Purpose**
 >
-> This appendix walks a fictitious project — "CloudApp Migration" — through all five phases of the architecture review process. It shows what each artifact looks like when populated, so first-time adopters have a concrete reference.
+> This appendix walks a fictitious project, "CloudApp Migration", through all five phases of the architecture review process. It shows what each artifact looks like when populated, so first-time adopters have a concrete reference.
 
 ### A.1 Scenario
 
@@ -794,5 +794,5 @@ THREAT MODEL - CloudApp Migration               AR-2026-0001 - TM-001
 1. **Start early.** The intake form surfaced the SOX evidence concern on day one, which gave Governance time to map controls before go-live.
 2. **Threat modeling changed the design.** The vendor API risk (TM-R01) prompted adding IP whitelisting and rate limiting that were not in the original architecture.
 3. **Pre-approved patterns reduce Phase 2 time.** The AWS VPC landing-zone pattern was pre-approved; the team skipped the VPC design review and focused on application-layer controls.
-4. **Risk acceptance is not failure.** The KMS key type acceptance was a deliberate decision after documented analysis — SOX auditibility was preserved via compensating controls.
+4. **Risk acceptance is not failure.** The KMS key type acceptance was a deliberate decision after documented analysis; SOX auditibility was preserved via compensating controls.
 5. **Evidence continuity from day one.** CloudTrail was configured before the first workload deployment, ensuring no gap in SOX evidence during migration.

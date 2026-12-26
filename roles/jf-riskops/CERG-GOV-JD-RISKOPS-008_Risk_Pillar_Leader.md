@@ -46,7 +46,16 @@ The Risk Pillar Leader is accountable for the Cyber Risk pillar: the continuous 
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the Risk pillar's strategy, delivery, budget, and talent - Govern exposure management operations: scanning coverage, finding triage, SLA enforcement, and remediation tracking - Govern adversarial testing: penetration testing, red team operations, and purple team exercises - Govern threat intelligence: collection, analysis, dissemination, and translation into detection and control priorities - Govern vendor and third-party risk assessment: tiering, assessment, and supply chain risk monitoring - Hold Medium severity risk-acceptance authority per the Risk Management Framework - Report exposure posture to the CISO: vulnerability trends, adversary activity, vendor risk portfolio, and key risk indicators - Coordinate with Engineering to ensure vulnerability and testing findings drive architectural improvements - Coordinate with Governance to ensure risk data feeds the risk register, compliance posture, and metrics dashboard - Develop the Risk leadership bench and manage team health, retention, and growth
+- Own the Risk pillar's strategy, delivery, budget, and talent
+- Govern exposure management operations: scanning coverage, finding triage, SLA enforcement, and remediation tracking
+- Govern adversarial testing: penetration testing, red team operations, and purple team exercises
+- Govern threat intelligence: collection, analysis, dissemination, and translation into detection and control priorities
+- Govern vendor and third-party risk assessment: tiering, assessment, and supply chain risk monitoring
+- Hold Medium severity risk-acceptance authority per the Risk Management Framework
+- Report exposure posture to the CISO: vulnerability trends, adversary activity, vendor risk portfolio, and key risk indicators
+- Coordinate with Engineering to ensure vulnerability and testing findings drive architectural improvements
+- Coordinate with Governance to ensure risk data feeds the risk register, compliance posture, and metrics dashboard
+- Develop the Risk leadership bench and manage team health, retention, and growth
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +65,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in exposure management, penetration testing, threat intelligence, or vendor risk management - Risk quantification and reporting: ability to translate technical exposure data into business-risk terms - People leadership: demonstrated ability to lead, develop, and retain a multi-function risk team - Cross-functional collaboration: ability to work with Engineering on remediation and with Governance on risk register and compliance alignment - Experience with OT risk considerations (if the organization has an OT footprint) - Budget and vendor management: security testing vendors, threat intelligence feeds, exposure management platforms
+- Deep expertise in exposure management, penetration testing, threat intelligence, or vendor risk management
+- Risk quantification and reporting: ability to translate technical exposure data into business-risk terms
+- People leadership: demonstrated ability to lead, develop, and retain a multi-function risk team
+- Cross-functional collaboration: ability to work with Engineering on remediation and with Governance on risk register and compliance alignment
+- Experience with OT risk considerations (if the organization has an OT footprint)
+- Budget and vendor management: security testing vendors, threat intelligence feeds, exposure management platforms
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,10 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 15+ years in cybersecurity, with 8+ years in risk management or offensive security leadership - 5+ years of people management at increasing scope - Bachelor's degree in a relevant field; advanced degree preferred - Relevant certifications: CISSP, CISM, CRISC, GPEN, or equivalent
+- 15+ years in cybersecurity, with 8+ years in risk management or offensive security leadership
+- 5+ years of people management at increasing scope
+- Bachelor's degree in a relevant field; advanced degree preferred
+- Relevant certifications: CISSP, CISM, CRISC, GPEN, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +160,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

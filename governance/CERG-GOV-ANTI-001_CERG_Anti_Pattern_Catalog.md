@@ -227,7 +227,7 @@ The catalog is intentionally blunt. The goal is not to shame teams. The goal is 
 
 ## 7. Incident Response Anti-Patterns
 
-CERG treats incident response as an adjacent function owned by the standing IR team. The patterns below describe failure modes in the CERG / IR boundary — how CERG capabilities support IR through evidence provision, asset and exposure context, lessons-learned routing, and procedure synchronization. They are not intended as an IR governance framework; the Incident Response Plan ([`CERG-PLN-IR-001`](../plans/CERG-PLN-IR-001_Incident_Response_Plan.md)) and playbook set ([`CERG-PRC-IR-002`](../procedures/CERG-PRC-IR-002_Incident_Response_Playbook_Set.md)) serve that role.
+CERG treats incident response as an adjacent function owned by the standing IR team. The patterns below describe failure modes in the CERG / IR boundary: how CERG capabilities support IR through evidence provision, asset and exposure context, lessons-learned routing, and procedure synchronization. They are not intended as an IR governance framework; the Incident Response Plan ([`CERG-PLN-IR-001`](../plans/CERG-PLN-IR-001_Incident_Response_Plan.md)) and playbook set ([`CERG-PRC-IR-002`](../procedures/CERG-PRC-IR-002_Incident_Response_Playbook_Set.md)) serve that role.
 
 ### 7.1 ANTI-IR-001 — Restore-and-Declare-Resolved
 
@@ -289,7 +289,7 @@ CERG treats incident response as an adjacent function owned by the standing IR t
 
 **What it looks like:** Risks enter the register and never leave. No treatment tracking, no reassessment cadence, no closure criteria, no retirement process. The register grows with every quarterly review but no risk is ever retired, accepted, or mitigated to closure. The oldest entries become noise that drowns out current concerns.
 
-**Why it fails:** This is a lifecycle and closure failure, distinct from a cadence failure (where risks exist but are never reviewed). A cemetery register may be reviewed quarterly yet still accumulate — entries are discussed but never resolved. It becomes an inventory problem rather than a risk management tool. Owners stop distinguishing material from stale, and material risks are buried under entries that should have been closed, accepted, or escalated long ago.
+**Why it fails:** This is a lifecycle and closure failure, distinct from a cadence failure (where risks exist but are never reviewed). A cemetery register may be reviewed quarterly yet still accumulate; entries are discussed but never resolved. It becomes an inventory problem rather than a risk management tool. Owners stop distinguishing material from stale, and material risks are buried under entries that should have been closed, accepted, or escalated long ago.
 
 **Corrective action:** Every risk in the register must have a treatment plan, reassessment interval, and exit criteria. Use the risk management framework at [`CERG-GOV-RMF-001`](CERG-GOV-RMF-001_Risk_Management_Framework.md) to define lifecycle stages. Archive or close risks whose circumstances have changed. If a risk has had no owner action for two consecutive review cycles, escalate it as a governance concern.
 
@@ -325,7 +325,7 @@ CERG treats incident response as an adjacent function owned by the standing IR t
 
 **What it looks like:** The security function is defined entirely by blocking: blocking tools, blocking vendor approvals, blocking project timelines, blocking access requests. Every interaction with security begins with a denial or a delay. There is no enablement path, no advisory capability, no fast lane for compliant innovation.
 
-**Why it fails:** A security team defined by blocking becomes a bottleneck. Business units learn to route around security — hiding projects, making exceptions without review, or self-attesting compliance. The organization loses visibility and the security team loses credibility.
+**Why it fails:** A security team defined by blocking becomes a bottleneck. Business units learn to route around security, hiding projects, making exceptions without review, or self-attesting compliance. The organization loses visibility and the security team loses credibility.
 
 **Corrective action:** Define the security function as both gate and guide. For every control or review point, provide an enablement path: a pre-approved pattern, a self-service check, an advisory consultation, or an expedited exception process. Use the operating model at [`CERG-GOV-OM-001`](CERG-GOV-OM-001_CERG_Operating_Model.md) to define security's advisory and enablement responsibilities alongside its control responsibilities. Track the ratio of enabled-to-blocked decisions as a health metric.
 
@@ -345,7 +345,7 @@ CERG treats incident response as an adjacent function owned by the standing IR t
 
 **What it looks like:** The security report features metrics like "scans run: 2,400," "alerts triaged: 850," "training modules completed: 1,200." These activity counts are presented as proof that security capabilities are operating effectively.
 
-**Why it fails:** Activity measures effort, not effectiveness. Running 2,400 scans means nothing if critical vulnerabilities are not being remediated. Triaging 850 alerts means nothing if triage quality is poor or the same alert fires 800 times. Activity metrics create the illusion of productivity without answering the question: is the outcome improving?.
+**Why it fails:** Activity measures effort, not effectiveness. Running 2,400 scans means nothing if critical vulnerabilities are not being remediated. Triaging 850 alerts means nothing if triage quality is poor or the same alert fires 800 times. Activity metrics create the illusion of productivity without answering the question: is the outcome improving?
 
 **Corrective action:** Pair every activity metric with an outcome metric. Scans run should pair with mean-time-to-remediate and recurrence rate. Alerts triaged should pair with time-to-triage, false-positive rate, and incidents detected. Training completed should pair with demonstrated competency or reduced security incidents from human error. Use the reporting guidance at [`CERG-GOV-MTR-001`](CERG-GOV-MTR-001_Metrics_Dashboard_and_Reporting.md) for outcome-oriented metric design.
 
@@ -391,7 +391,7 @@ CERG treats incident response as an adjacent function owned by the standing IR t
 
 ### 13.1 ANTI-ORG-001 — Do-More-with-Less as Strategy
 
-**What it looks like:** "We need to do more with less" is repeated as a strategic direction every budget cycle. Security scope expands — new regulations, new tool categories, new threat vectors — but headcount and budget remain flat or shrink. No explicit risk acceptance is documented for the resulting gaps. The team absorbs the workload until burnout, attrition, or a material failure forces acknowledgment.
+**What it looks like:** "We need to do more with less" is repeated as a strategic direction every budget cycle. Security scope expands (new regulations, new tool categories, new threat vectors) but headcount and budget remain flat or shrink. No explicit risk acceptance is documented for the resulting gaps. The team absorbs the workload until burnout, attrition, or a material failure forces acknowledgment.
 
 **Why it fails:** "Do more with less" is not a strategy; it is the absence of one. It conflates efficiency with scope creep and treats unfunded mandates as acceptable. Without a documented risk acceptance for the gap between assigned scope and available capacity, the organization is operating with invisible risk. The failure, when it comes, will be attributed to execution rather than to the strategic decision to underfund.
 
@@ -407,7 +407,7 @@ CERG treats incident response as an adjacent function owned by the standing IR t
 
 ### 13.3 ANTI-ORG-003 — Responsibility Without Authority
 
-**What it looks like:** A role carries accountability for a security capability — risk management, evidence quality, third-party oversight — but has no budget control, no hiring authority, no decision rights over the systems or processes that determine the outcome. The person is responsible for the result but cannot change the inputs.
+**What it looks like:** A role carries accountability for a security capability (risk management, evidence quality, third-party oversight) but has no budget control, no hiring authority, no decision rights over the systems or processes that determine the outcome. The person is responsible for the result but cannot change the inputs.
 
 **Why it fails:** Responsibility without authority is a failure of role design. It creates frustration, turnover, and capability stagnation. The person in the role can report problems but cannot fix them. The gap between what the role is accountable for and what it can control is invisible in the RACI but visible in the outcomes.
 

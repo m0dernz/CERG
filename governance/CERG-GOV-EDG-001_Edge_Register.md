@@ -38,7 +38,7 @@ That edge no longer exists in any useful form. Organizations operate across SaaS
 
 > **The organizational edge is not a network diagram. It is the set of boundaries across which the organization's security posture can be changed by someone outside the organization.**
 
-CERG maintains this Edge Register as the authoritative inventory of organizational edges. It is not a replacement for the TPRM procedure — it is the conceptual model that elevates third-party and supply-chain risk from "a procedure" to a first-class architectural concern. The TPRM procedure ([CERG-PRC-TPRM-001](../procedures/CERG-PRC-TPRM-001_Third_Party_and_Supply_Chain_Risk_Procedure.md)) is the operational document that implements this model.
+CERG maintains this Edge Register as the authoritative inventory of organizational edges. It is not a replacement for the TPRM procedure; it is the conceptual model that elevates third-party and supply-chain risk from "a procedure" to a first-class architectural concern. The TPRM procedure ([CERG-PRC-TPRM-001](../procedures/CERG-PRC-TPRM-001_Third_Party_and_Supply_Chain_Risk_Procedure.md)) is the operational document that implements this model.
 
 A program that truly knows its edge is less impressed by AI-powered attack branding. The edge doesn't care whether the attacker used AI. It cares whether the path existed.
 
@@ -48,7 +48,7 @@ A program that truly knows its edge is less impressed by AI-powered attack brand
 
 ### 2.1 Network Edge
 
-The traditional perimeter — and still relevant. What is Internet-reachable? What VPNs, APIs, and remote-access paths exist?
+The traditional perimeter: still relevant. What is Internet-reachable? What VPNs, APIs, and remote-access paths exist?
 
 | Attribute | Description |
 |-----------|-------------|
@@ -96,7 +96,7 @@ Vendors and service providers with privileged access, remote connectivity, or ad
 
 ### 2.5 Software Supply Edge
 
-Every dependency — open-source library, commercial SDK, CI/CD pipeline, build system — is a path through which malicious code can enter the organization.
+Every dependency, including open-source libraries, commercial SDKs, CI/CD pipelines, and build systems, is a path through which malicious code can enter the organization.
 
 | Attribute | Description |
 |-----------|-------------|
@@ -108,7 +108,7 @@ Every dependency — open-source library, commercial SDK, CI/CD pipeline, build 
 
 ### 2.6 Data Edge
 
-Every path through which organizational data leaves the organization's control — subprocessors, external data shares, outbound integrations, backup targets.
+Every path through which organizational data leaves the organization's control: subprocessors, external data shares, outbound integrations, and backup targets.
 
 | Attribute | Description |
 |-----------|-------------|
@@ -158,7 +158,7 @@ Not all edges can be controlled. Some can only be influenced, contracted, or mon
 
 **Operating at each level:**
 
-- **Direct and Shared control** environments follow standard CERG controls — baselines, scanning, change management, evidence collection.
+- **Direct and Shared control** environments follow standard CERG controls: baselines, scanning, change management, and evidence collection.
 - **Contractual control** environments require: security clauses in contracts, annual evidence collection (SOC 2, ISO 27001, or equivalent), incident notification commitments, and a tested kill-switch procedure.
 - **Opaque dependency** environments require: documented residual risk acceptance, an exit/migration plan, compensating monitoring (e.g., CSPM/SSPM for what IS visible), and a documented assumption of what the dependency provides. CERG does not pretend to control what it cannot control.
 

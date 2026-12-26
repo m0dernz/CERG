@@ -46,7 +46,15 @@ The Endpoint Engineer owns endpoint and mobile security: the operating system ba
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Design, implement, and maintain endpoint security baselines for Windows, macOS, and Linux - Govern the endpoint detection and response (EDR) platform: agent deployment, policy tuning, alert triage, and investigation support - Own mobile device management (MDM) and mobile threat defense (MTD) configuration - Define and enforce device posture requirements for conditional access (patch level, disk encryption, firewall status, EDR health) - Manage endpoint configuration drift: detect, report, and remediate deviations from the baseline - Contribute to the Endpoint and Mobile Security Standard and maintain its technical requirements - Support the Secure Configuration Baseline Standard with endpoint-specific hardening guidance - Investigate endpoint-compromise scenarios: malware execution, credential theft, lateral movement from compromised endpoints - Partner with IT operations on endpoint deployment, patching, and lifecycle management
+- Design, implement, and maintain endpoint security baselines for Windows, macOS, and Linux
+- Govern the endpoint detection and response (EDR) platform: agent deployment, policy tuning, alert triage, and investigation support
+- Own mobile device management (MDM) and mobile threat defense (MTD) configuration
+- Define and enforce device posture requirements for conditional access (patch level, disk encryption, firewall status, EDR health)
+- Manage endpoint configuration drift: detect, report, and remediate deviations from the baseline
+- Contribute to the Endpoint and Mobile Security Standard and maintain its technical requirements
+- Support the Secure Configuration Baseline Standard with endpoint-specific hardening guidance
+- Investigate endpoint-compromise scenarios: malware execution, credential theft, lateral movement from compromised endpoints
+- Partner with IT operations on endpoint deployment, patching, and lifecycle management
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise with at least two endpoint platforms: Windows, macOS, and/or Linux - EDR platform expertise: CrowdStrike, Microsoft Defender for Endpoint, SentinelOne, or equivalent - Mobile device management: Intune, Jamf, Workspace ONE, or equivalent - Endpoint hardening frameworks: CIS Benchmarks, DISA STIGs, Microsoft security baselines - Scripting and automation: PowerShell, Bash, Python - Understanding of modern endpoint threats: ransomware, fileless malware, LOLBins, supply chain compromise
+- Deep expertise with at least two endpoint platforms: Windows, macOS, and/or Linux
+- EDR platform expertise: CrowdStrike, Microsoft Defender for Endpoint, SentinelOne, or equivalent
+- Mobile device management: Intune, Jamf, Workspace ONE, or equivalent
+- Endpoint hardening frameworks: CIS Benchmarks, DISA STIGs, Microsoft security baselines
+- Scripting and automation: PowerShell, Bash, Python
+- Understanding of modern endpoint threats: ransomware, fileless malware, LOLBins, supply chain compromise
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-10+ years in endpoint management, IT operations, or cybersecurity - Bachelor's degree in a relevant technical field or equivalent experience - Relevant certifications: GCFE, GCFA, vendor-specific EDR certifications, or equivalent
+- 3-10+ years in endpoint management, IT operations, or cybersecurity
+- Bachelor's degree in a relevant technical field or equivalent experience
+- Relevant certifications: GCFE, GCFA, vendor-specific EDR certifications, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

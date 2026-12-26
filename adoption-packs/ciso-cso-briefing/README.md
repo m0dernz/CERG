@@ -1,6 +1,6 @@
 # CISO / CSO Executive Briefing Pack
 
-**Purpose:** help a CISO, CSO, CIO, or security executive decide whether CERG is a useful operating model for improving security outcomes — not merely whether the organization can adopt another framework.
+**Purpose:** help a CISO, CSO, CIO, or security executive decide whether CERG is a useful operating model for improving security outcomes, not merely whether the organization can adopt another framework.
 
 CERG is large by design, but executives should not be briefed on the document library first. They should be briefed on the operating problem CERG solves:
 

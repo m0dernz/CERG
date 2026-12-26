@@ -46,7 +46,15 @@ The CMMC / Federal Compliance Manager owns the organization's compliance posture
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the CUI/CMMC compliance program: NIST 800-171 control implementation, CMMC assessment readiness, and CUI handling governance - Maintain the System Security Plan (SSP): system boundaries, control implementation descriptions, and responsible parties - Maintain the Plan of Action and Milestones (POA&M): track open findings, remediation progress, and milestone dates - Manage the CUI / CMMC Operational Package: procedures, templates, evidence requirements, and assessment preparation materials - Coordinate CMMC assessments: C3PAO logistics, evidence production, subject-matter-expert preparation, and finding response - Govern CUI handling: marking, storage, transmission, and destruction requirements across the organization - Monitor federal cybersecurity requirements (DFARS, Executive Orders, NIST updates) and prepare the organization for changes - Report CMMC compliance posture to the Governance Pillar Leader and CISO - Support federal contract security requirements beyond CMMC where applicable
+- Own the CUI/CMMC compliance program: NIST 800-171 control implementation, CMMC assessment readiness, and CUI handling governance
+- Maintain the System Security Plan (SSP): system boundaries, control implementation descriptions, and responsible parties
+- Maintain the Plan of Action and Milestones (POA&M): track open findings, remediation progress, and milestone dates
+- Manage the CUI / CMMC Operational Package: procedures, templates, evidence requirements, and assessment preparation materials
+- Coordinate CMMC assessments: C3PAO logistics, evidence production, subject-matter-expert preparation, and finding response
+- Govern CUI handling: marking, storage, transmission, and destruction requirements across the organization
+- Monitor federal cybersecurity requirements (DFARS, Executive Orders, NIST updates) and prepare the organization for changes
+- Report CMMC compliance posture to the Governance Pillar Leader and CISO
+- Support federal contract security requirements beyond CMMC where applicable
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,12 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in NIST 800-171 and CMMC 2.0 requirements and assessment methodology - SSP and POA&M management - CUI handling requirements: marking, storage, transmission, and destruction per 32 CFR Part 2002 - Federal acquisition regulations (DFARS 252.204-7012, 7019, 7020, 7021) as they relate to cybersecurity - Experience with CMMC assessment preparation and execution - NIST 800-53 familiarity (the parent framework for 800-171)
+- Deep expertise in NIST 800-171 and CMMC 2.0 requirements and assessment methodology
+- SSP and POA&M management
+- CUI handling requirements: marking, storage, transmission, and destruction per 32 CFR Part 2002
+- Federal acquisition regulations (DFARS 252.204-7012, 7019, 7020, 7021) as they relate to cybersecurity
+- Experience with CMMC assessment preparation and execution
+- NIST 800-53 familiarity (the parent framework for 800-171)
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 7-15+ years in federal cybersecurity compliance, defense industrial base security, or related field - Bachelor's degree or equivalent experience - Relevant certifications: CISSP, CISA, CMMC-CCP, CMMC-CCA, or equivalent
+- 7-15+ years in federal cybersecurity compliance, defense industrial base security, or related field
+- Bachelor's degree or equivalent experience
+- Relevant certifications: CISSP, CISA, CMMC-CCP, CMMC-CCA, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 

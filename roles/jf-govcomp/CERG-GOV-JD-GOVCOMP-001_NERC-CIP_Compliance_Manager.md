@@ -46,7 +46,16 @@ The NERC-CIP Compliance Manager owns the organization's compliance posture for N
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Own the NERC-CIP compliance program: CIP-002 through CIP-011, plus CIP-014 (physical security) where applicable - Maintain the NERC-CIP Operational Package: procedures, evidence requirements, compliance calendar, and self-assessment tools - Manage the NERC-CIP evidence library: ensure every CIP requirement has current, auditable evidence - Track CIP deviations and mitigation plans, ensuring timely remediation and regulatory reporting - Coordinate NERC-CIP audits and regulatory exams: auditor logistics, evidence production, subject-matter-expert coordination, and response drafting - Serve as the primary liaison to the Regional Entity and NERC for compliance matters - Monitor NERC-CIP standards development and prepare the organization for new and revised requirements - Partner with OT Security Engineer and OT Risk Analyst to ensure compliance activities reflect operational reality - Report CIP compliance posture to the Governance Pillar Leader and CISO - Manage the CIP compliance team in large organizations; operate as an individual contributor in small ones
+- Own the NERC-CIP compliance program: CIP-002 through CIP-011, plus CIP-014 (physical security) where applicable
+- Maintain the NERC-CIP Operational Package: procedures, evidence requirements, compliance calendar, and self-assessment tools
+- Manage the NERC-CIP evidence library: ensure every CIP requirement has current, auditable evidence
+- Track CIP deviations and mitigation plans, ensuring timely remediation and regulatory reporting
+- Coordinate NERC-CIP audits and regulatory exams: auditor logistics, evidence production, subject-matter-expert coordination, and response drafting
+- Serve as the primary liaison to the Regional Entity and NERC for compliance matters
+- Monitor NERC-CIP standards development and prepare the organization for new and revised requirements
+- Partner with OT Security Engineer and OT Risk Analyst to ensure compliance activities reflect operational reality
+- Report CIP compliance posture to the Governance Pillar Leader and CISO
+- Manage the CIP compliance team in large organizations; operate as an individual contributor in small ones
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +65,11 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in NERC-CIP standards (CIP-002 through CIP-011) and the NERC compliance monitoring and enforcement program - Evidence management and audit preparation for regulatory exams - OT/ICS operational awareness: understanding of BES Cyber Systems, ESP design, and OT operational constraints - Regulatory communication: ability to represent the organization to NERC, Regional Entities, and auditors - Experience with compliance documentation tools and evidence management platforms
+- Deep expertise in NERC-CIP standards (CIP-002 through CIP-011) and the NERC compliance monitoring and enforcement program
+- Evidence management and audit preparation for regulatory exams
+- OT/ICS operational awareness: understanding of BES Cyber Systems, ESP design, and OT operational constraints
+- Regulatory communication: ability to represent the organization to NERC, Regional Entities, and auditors
+- Experience with compliance documentation tools and evidence management platforms
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 7-15+ years in NERC compliance, OT cybersecurity, or regulated energy-sector organization operations - Bachelor's degree or equivalent experience in the regulated energy-sector organization industry - Relevant certifications: CISSP, CISA, NERC-specific training credentials, or equivalent
+- 7-15+ years in NERC compliance, OT cybersecurity, or regulated energy-sector organization operations
+- Bachelor's degree or equivalent experience in the regulated energy-sector organization industry
+- Relevant certifications: CISSP, CISA, NERC-specific training credentials, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
