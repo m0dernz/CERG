@@ -46,7 +46,15 @@ The Adversarial Testing Lead operates the Adversarial Validation Procedure. They
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Plan, execute, and report on internal penetration tests across IT, cloud, and OT environments - Design and execute red team exercises: objective-based adversary simulation testing detection and response capabilities - Run purple team exercises: collaborative testing with the Detection Engineer to validate and improve detection coverage - Document findings with clear attack paths, evidence, severity ratings, and actionable remediation guidance - Track finding remediation and verify closure through retesting - Maintain the offensive security tooling and lab environment - Coordinate external penetration testing and red team engagements when external providers are used - Contribute threat-emulation scenarios to detection engineering - Provide adversary-perspective input to threat modeling and architecture review
+- Plan, execute, and report on internal penetration tests across IT, cloud, and OT environments
+- Design and execute red team exercises: objective-based adversary simulation testing detection and response capabilities
+- Run purple team exercises: collaborative testing with the Detection Engineer to validate and improve detection coverage
+- Document findings with clear attack paths, evidence, severity ratings, and actionable remediation guidance
+- Track finding remediation and verify closure through retesting
+- Maintain the offensive security tooling and lab environment
+- Coordinate external penetration testing and red team engagements when external providers are used
+- Contribute threat-emulation scenarios to detection engineering
+- Provide adversary-perspective input to threat modeling and architecture review
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +64,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep expertise in offensive security: network penetration testing, web application testing, cloud security testing, and social engineering - Red team operations: C2 frameworks (Cobalt Strike, Mythic, Sliver), evasion techniques, operational security - Active Directory attack paths and modern Windows enterprise attack techniques - Cloud penetration testing across AWS, Azure, and/or GCP - OT/ICS security testing awareness (if the organization has OT) - Strong written communication: penetration test reports are read by engineers, executives, and possibly regulators - Relevant certifications: OSCP, OSCE, GPEN, GXPN, CREST, or equivalent
+- Deep expertise in offensive security: network penetration testing, web application testing, cloud security testing, and social engineering
+- Red team operations: C2 frameworks (Cobalt Strike, Mythic, Sliver), evasion techniques, operational security
+- Active Directory attack paths and modern Windows enterprise attack techniques
+- Cloud penetration testing across AWS, Azure, and/or GCP
+- OT/ICS security testing awareness (if the organization has OT)
+- Strong written communication: penetration test reports are read by engineers, executives, and possibly regulators
+- Relevant certifications: OSCP, OSCE, GPEN, GXPN, CREST, or equivalent
 
 ### 5.2 Technical Skills
 
@@ -94,7 +108,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 5-12+ years in cybersecurity, with 3+ years in offensive security - Bachelor's degree or equivalent experience - One or more advanced offensive security certifications required
+- 5-12+ years in cybersecurity, with 3+ years in offensive security
+- Bachelor's degree or equivalent experience
+- One or more advanced offensive security certifications required
 
 ### 7.2 Certifications
 
@@ -143,7 +159,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
