@@ -44,7 +44,7 @@ It applies to all non-employee staff performing CERG work: independent contracto
 
 > **Contractors Are a Force Multiplier, Not a Replacement for Capability**
 >
-> A contractor can accelerate a cloud migration, clear a exposure backlog, or run a CMMC assessment readiness program. A contractor cannot be the organization's institutional memory, its regulatory relationship, or its leadership bench. The Framework envisions a CERG team where contractors supplement, not substitute for, the employee core. This document ensures that distinction does not blur in practice.
+> A contractor can accelerate a cloud migration, clear an exposure backlog, or run a CMMC assessment readiness program. A contractor cannot be the organization's institutional memory, its regulatory relationship, or its leadership bench. The Framework envisions a CERG team where contractors supplement, not substitute for, the employee core. This document ensures that distinction does not blur in practice.
 
 ---
 
