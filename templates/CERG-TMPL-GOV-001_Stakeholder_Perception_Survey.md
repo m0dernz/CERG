@@ -77,8 +77,8 @@ Each question uses a 5-point Likert scale: Strongly Agree (5), Agree (4), Neutra
 |---|---|---|
 | 1 | Security engaged early enough to influence the project outcome. | Engineering intake timeliness |
 | 2 | The security review added value beyond checking a compliance box. | Perceived value of engagement |
-| 3 | Security requirements were clear and actionable : I knew what to do. | Quality of guidance |
-| 4 | The yes-and approach was evident : we got to yes with guardrails rather than a flat no. | Governance orientation |
+| 3 | Security requirements were clear and actionable: I knew what to do. | Quality of guidance |
+| 4 | The yes-and approach was evident: we got to yes with guardrails rather than a flat no. | Governance orientation |
 | 5 | I would proactively engage security on my next project. | Willingness to re-engage (the ultimate value test) |
 | 6 | Security understood our business constraints and worked within them. | Business empathy and pragmatism |
 | 7 | The security engagement did not meaningfully delay our timeline. | Operational efficiency |
