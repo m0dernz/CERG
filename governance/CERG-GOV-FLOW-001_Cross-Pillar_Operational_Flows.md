@@ -710,7 +710,7 @@ Recurring findings across multiple systems in the same control family trigger a 
 ### Mandatory Rules
 - No finding may remain undefined beyond triage SLA or the owning procedure's classification deadline.
 - Engineering may not close a Critical, High, Material Risk, PPR, adversarial, audit, or regulated-scope finding unilaterally; Risk must validate.
-- **Self-Service Closure (Medium/Low):** Engineering may close Medium and Low findings when automated validation confirms the fix and no regulated-scope, active-exploitation, adversarial-test, or audit requirement requires independent validation. Automated validation includes: authenticated vulnerability re-scan (findings from scanning), SAST re-scan passing (findings from code review), CSPM posture check passing (findings from cloud posture), or policy-as-code gate passing (findings from IaC review). Risk validates Medium/Low findings by exception — spot-checking a sample rather than re-validating every closure.
+- **Self-Service Closure (Medium/Low):** Engineering may close Medium and Low findings when automated validation confirms the fix and no regulated-scope, active-exploitation, adversarial-test, or audit requirement requires independent validation. Automated validation includes: authenticated vulnerability re-scan (findings from scanning), SAST re-scan passing (findings from code review), CSPM posture check passing (findings from cloud posture), or policy-as-code gate passing (findings from IaC review). Risk validates Medium/Low findings by exception, spot-checking a sample rather than re-validating every closure.
 - Any control not met as written or on time routes to exception review; any residual risk accepted after that review follows [`CERG-GOV-RMF-001`](CERG-GOV-RMF-001_Risk_Management_Framework.md) §9.7 and [`CERG-PRC-RM-001`](../procedures/CERG-PRC-RM-001_Risk_Register_and_Exception_Process.md).
 - Accepted residual risk requires the Business Owner or Executive Sponsor acceptance required by RMF-001 §9.7, rationale, conditions, review cadence, and expiration if applicable.
 
@@ -1018,11 +1018,11 @@ Convert operational data into management action, improvement backlog, standards 
 - weighted sum of (open findings × 1) + (open exceptions × 3) + (accepted risks × 2) per NIST control family
 - % of exceptions within 30 days of expiration without a renewal or closure decision
 - % of flow steps where a pillar missed its SLA, reported monthly per pillar
-- **Review cycle time by tier**: median hours/days from F-02 intake to security disposition, reported by review tier (T1/T2/T3) — measures whether review depth is proportional to project risk
-- **Deployment frequency of reviewed projects**: number of deployments per week for projects that passed F-02 review — measures whether security review enables or impedes delivery velocity
-- **Pre-approved change ratio**: % of F-05 changes classified as Pre-Approved vs. Standard/Major — measures whether the change classification model is appropriately tuned; a ratio below 30% suggests over-classification
-- **Automated closure rate**: % of F-04 Medium/Low findings closed via self-service automated validation vs. manual Risk validation — measures automation adoption
-- **SLA breach rate by pillar**: % of flow steps where a pillar missed its SLA, reported monthly per pillar — identifies bottlenecks across Engineering, Risk, and Governance
+- **Review cycle time by tier**: median hours/days from F-02 intake to security disposition, reported by review tier (T1/T2/T3), measuring whether review depth is proportional to project risk
+- **Deployment frequency of reviewed projects**: number of deployments per week for projects that passed F-02 review, measuring whether security review enables or impedes delivery velocity
+- **Pre-approved change ratio**: % of F-05 changes classified as Pre-Approved vs. Standard/Major, measuring whether the change classification model is appropriately tuned; a ratio below 30% suggests over-classification
+- **Automated closure rate**: % of F-04 Medium/Low findings closed via self-service automated validation vs. manual Risk validation, measuring automation adoption
+- **SLA breach rate by pillar**: % of flow steps where a pillar missed its SLA, reported monthly per pillar, identifying bottlenecks across Engineering, Risk, and Governance
 ### Mandatory Rules
 - Every threshold breach must produce an action type or explicit no-action rationale.
 - Metrics without evidence links are not board-reportable.
