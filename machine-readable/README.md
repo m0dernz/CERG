@@ -17,9 +17,9 @@ This directory contains machine-readable YAML specifications generated from the 
 | `cerg-flows.yaml` | Production | 7 cross-pillar flow specifications |
 | `cerg-record-schemas.yaml` | Production | Core operational record schemas |
 | `cerg-runtime-model.yaml` | Stable | Core operational objects |
-| `cerg-requirements.yaml` | **Pilot** | 85 atomic requirements extracted from 8 normative source documents. `owner_role` and `evidence_required` fields require population during adoption — see file header for instructions. |
-| `cerg-vulnerability-priority-model.yaml` | Stable | Priority formula references CVSS-weighting — adopters should calibrate weights to their environment |
-| All other schemas | Stable | Single-purpose companion schema files — adopt as-is or adapt |
+| `cerg-requirements.yaml` | **Pilot** | 85 atomic requirements extracted from 8 normative source documents. `owner_role` and `evidence_required` fields require population during adoption: see file header for instructions. |
+| `cerg-vulnerability-priority-model.yaml` | Stable | Priority formula references CVSS-weighting: adopters should calibrate weights to their environment |
+| All other schemas | Stable | Single-purpose companion schema files: adopt as-is or adapt |
 
 ## Adoption Checklist
 
@@ -37,7 +37,7 @@ For each machine-readable artifact:
 |------|---------|--------|
 | `cerg-llm-index.json` | Full local Markdown corpus index for LLM/agent consumption | Repo-local Markdown corpus |
 | `cerg-manifest.yaml` | Canonical manifest of all 118 governed CERG source artifacts with metadata, hashes, canonical paths, and LLM consumption flags | Governed Markdown artifact metadata |
-| `cerg-publication-manifest.yaml` | Publication eligibility for each governed artifact — separates lifecycle approval from "safe to publish" | Document metadata |
+| `cerg-publication-manifest.yaml` | Publication eligibility for each governed artifact: separates lifecycle approval from "safe to publish" | Document metadata |
 | `cerg-content-tags.yaml` | Content type tags for every section heading in the corpus | All CERG documents |
 | `cerg-document-tiers.yaml` | Adoption tiers, loading order, safe deferrals, and agent task mapping | README, START-HERE, IMP-005, MVC spine, adoption aids |
 | `cerg-agent-extension-roadmap.yaml` | Structured disposition of optional extension ideas so agents do not expand core CERG by default | Maintainer review of agent/automation extension proposals |
