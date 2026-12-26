@@ -92,7 +92,7 @@ Do not begin by editing every standard. Start by tailoring:
 
 1. Organization name and scope.
 2. Owners and approvers.
-3. Review cadence.
+3. Review cycle.
 4. Risk thresholds and acceptance authority.
 5. Record locations.
 
