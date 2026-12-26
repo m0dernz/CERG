@@ -46,7 +46,14 @@ The Threat Intelligence Analyst owns threat-actor tracking, intelligence collect
 
 ### 4.1 Core Responsibilities (All Grades)
 
-- Collect, process, and analyze threat intelligence from open-source, commercial, industry (E-ISAC, ISACs), and government sources - Track threat actors relevant to the organization's industry, geography, and technology footprint - Produce threat intelligence products: daily/weekly briefs, actor profiles, campaign reports, and strategic assessments - Disseminate actionable intelligence to Detection Engineering (new detection rules), Exposure Management (prioritize by active exploitation), and Engineering (design decisions informed by threat activity) - Maintain the organization's threat profile: what actors are targeting us, what techniques they use, what our most likely attack scenarios are - Support incident response with threat actor attribution and TTP context - Manage threat intelligence platform (TIP) and feed integrations - Build and maintain relationships with industry peers, ISACs, and government cybersecurity agencies
+- Collect, process, and analyze threat intelligence from open-source, commercial, industry (E-ISAC, ISACs), and government sources
+- Track threat actors relevant to the organization's industry, geography, and technology footprint
+- Produce threat intelligence products: daily/weekly briefs, actor profiles, campaign reports, and strategic assessments
+- Disseminate actionable intelligence to Detection Engineering (new detection rules), Exposure Management (prioritize by active exploitation), and Engineering (design decisions informed by threat activity)
+- Maintain the organization's threat profile: what actors are targeting us, what techniques they use, what our most likely attack scenarios are
+- Support incident response with threat actor attribution and TTP context
+- Manage threat intelligence platform (TIP) and feed integrations
+- Build and maintain relationships with industry peers, ISACs, and government cybersecurity agencies
 
 ### 4.2 Grade-Level Responsibility Differentiation
 
@@ -56,7 +63,13 @@ Grade-level responsibility differentiation for this role is defined in [JA-001 �
 
 ### 5.1 Domain Expertise
 
-- Deep understanding of the threat intelligence lifecycle: collection, processing, analysis, dissemination, feedback - Threat actor tracking: APT groups, criminal enterprises, hacktivists, and their TTPs - MITRE ATT&CK framework fluency: mapping threat activity to techniques and translating to detection opportunities - Intelligence analysis techniques: structured analytic techniques, confidence levels, intelligence writing - ICS/OT threat landscape awareness (if the organization has OT) - Open-source intelligence (OSINT) collection and analysis - Threat intelligence platforms: MISP, ThreatConnect, Anomali, or equivalent
+- Deep understanding of the threat intelligence lifecycle: collection, processing, analysis, dissemination, feedback
+- Threat actor tracking: APT groups, criminal enterprises, hacktivists, and their TTPs
+- MITRE ATT&CK framework fluency: mapping threat activity to techniques and translating to detection opportunities
+- Intelligence analysis techniques: structured analytic techniques, confidence levels, intelligence writing
+- ICS/OT threat landscape awareness (if the organization has OT)
+- Open-source intelligence (OSINT) collection and analysis
+- Threat intelligence platforms: MISP, ThreatConnect, Anomali, or equivalent
 
 ### 5.2 Technical Skills
 
@@ -94,7 +107,9 @@ The following Task, Knowledge, and Skill statements are extracted from the NIST 
 
 ### 7.1 Education
 
-- 3-12+ years in cybersecurity, threat intelligence, or intelligence analysis - Bachelor's degree in a relevant field (international relations, cybersecurity, intelligence studies) or equivalent experience - Relevant certifications: GCTI, CTIA, CISSP, or equivalent
+- 3-12+ years in cybersecurity, threat intelligence, or intelligence analysis
+- Bachelor's degree in a relevant field (international relations, cybersecurity, intelligence studies) or equivalent experience
+- Relevant certifications: GCTI, CTIA, CISSP, or equivalent
 
 ### 7.2 Certifications
 
@@ -143,7 +158,7 @@ Cross-family movement options are defined in the [Family-to-Family Career Lattic
 
 ### 11.3 Management Track Option
 
-At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion — an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
+At L3+ (SME track), a Management track option may be available per [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §8.1 (SME to Management Transition). Readiness indicators include: consistently sought out for guidance by junior team members, leading cross-functional initiatives without formal authority, and communicating clearly with non-technical stakeholders. The transition is a track change, not a grade promotion: an S3 Advisor moving to M1 Manager carries their technical credibility into the management role. Management competencies are defined in [CERG-GOV-CMP-001](../../governance/CERG-GOV-CMP-001_Competency_Model_and_Behavioral_Anchors.md) §7. See [CERG-GOV-JA-001](../../governance/CERG-GOV-JA-001_Job_Architecture_and_Grade_Framework.md) §5 for Management grade definitions (M1-M4) and §9 (Span of Control and Team Design) for when to create a management role.
 
 ## 12. Related CERG Documents
 
